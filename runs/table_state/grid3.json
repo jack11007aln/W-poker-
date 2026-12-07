@@ -1,0 +1,92 @@
+[
+ {
+  "frame": "f01865s_055950.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "qs",
+   "10d",
+   "2s"
+  ],
+  "hero": [
+   "8h",
+   "7c",
+   "8c",
+   "3d",
+   "ks"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    8,
+    13,
+    12,
+    10
+   ]
+  ],
+  "hand_from": 8
+ },
+ {
+  "frame": "f02999s_089970.jpg",
+  "cards": 7,
+  "readable": 7,
+  "board": [
+   "5c",
+   "jc",
+   "9s"
+  ],
+  "hero": [
+   "ad",
+   "6c",
+   "7d",
+   "kd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "high card",
+  "hand_code": [
+   0,
+   [
+    14,
+    13,
+    11,
+    9,
+    7
+   ]
+  ],
+  "hand_from": 7
+ },
+ {
+  "frame": "f00120s_003600.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "10c",
+   "5d",
+   "qd",
+   "5s"
+  ],
+  "hero": [
+   "kh",
+   "js",
+   "5c",
+   "8h",
+   "7d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "three of a kind",
+  "hand_code": [
+   3,
+   [
+    5,
+    13,
+    12
+   ]
+  ],
+  "hand_from": 9
+ }
+]

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+# 6 PyTorch checkpoints = 540 MB, three of them 166 MB each, which is over GitHub's hard
+# 100 MB per-file limit, so they cannot be pushed in a normal blob. train.py rebuilds them:
+#   tools/... detector training is in train.py, the rank/suit matcher (card_nn.py) needs no
+#   weights at all - it rebuilds its template bank from dataset/cards/labels.jsonl at load.
+# If you want them in the repo anyway, run:  git lfs install && git lfs track "*.pt"
+*.pt
+*.pth
+
+# scratch the tools drop next to their output
+*.tmp
+.launcher_port

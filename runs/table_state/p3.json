@@ -1,0 +1,129 @@
+[
+ {
+  "frame": "f03034s_091020.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "5c",
+   "jc",
+   "9s",
+   "2h",
+   "6h"
+  ],
+  "hero": [
+   "ad",
+   "6c",
+   "7d",
+   "10c",
+   "kd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    6,
+    14,
+    11,
+    9
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {
+   "hero": 90.0
+  }
+ },
+ {
+  "frame": "f01908s_057240.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [
+   "9h",
+   "9c",
+   "4s",
+   "js",
+   "qc"
+  ],
+  "hero": [],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    9,
+    12,
+    11,
+    4
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [
+   {
+    "role": "hero",
+    "start": 428,
+    "why": "no glyph",
+    "loose": null
+   },
+   {
+    "role": "hero",
+    "start": 460,
+    "why": "no glyph",
+    "loose": null
+   },
+   {
+    "role": "hero",
+    "start": 492,
+    "why": "no glyph",
+    "loose": null
+   },
+   {
+    "role": "hero",
+    "start": 524,
+    "why": "no glyph",
+    "loose": null
+   },
+   {
+    "role": "hero",
+    "start": 556,
+    "why": "no glyph",
+    "loose": null
+   }
+  ],
+  "bright": {
+   "hero": 101.5
+  }
+ },
+ {
+  "frame": "f00510s_015300.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "2h",
+   "2s",
+   "10s",
+   "5d",
+   "2c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "three of a kind",
+  "hand_code": [
+   3,
+   [
+    2,
+    10,
+    5
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {
+   "board": 90.0,
+   "hero": 90.0
+  }
+ }
+]

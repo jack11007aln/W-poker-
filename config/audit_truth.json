@@ -1,0 +1,13 @@
+{
+  "_comment": "Ground truth for 10 sampled frames, read by eye from the raw frames (corner pips are ~10 px, so these were verified on 3-6x crops). f01908 hero cards are face-down backs and are deliberately absent: nothing readable exists there. Used by tools/audit_cmp.py as the regression set for card-level recall/precision.",
+  "f00203s_006090.jpg": {"board": ["ac"], "hero": ["8d", "8c", "qs", "4h", "ad"]},
+  "f00424s_012720.jpg": {"board": ["3h", "10h", "7s"], "hero": ["6d", "5c", "9c", "8s", "jc"]},
+  "f01199s_035970.jpg": {"board": ["2c", "js", "ah", "4c"], "hero": ["7s", "2h", "7h", "4d", "3h"]},
+  "f01908s_057240.jpg": {"board": ["9h", "9c", "4s", "js", "qc"], "hero": []},
+  "f02044s_061320.jpg": {"board": ["2c", "ks", "2s", "ad", "2h"], "hero": ["10s", "qh", "9h", "7h", "9s"]},
+  "f02139s_064170.jpg": {"board": ["ad", "7d", "kc", "2c"], "hero": ["as", "8s", "4c", "qh", "qc"]},
+  "f02333s_069990.jpg": {"board": ["6d", "9d", "8h", "jc"], "hero": ["9c", "qh", "2h", "3h", "5d"]},
+  "f02935s_088050.jpg": {"board": ["qd", "7d", "6s", "4s", "ad"], "hero": ["7h", "8h", "5h", "10d", "as"]},
+  "f03034s_091020.jpg": {"board": ["5c", "jc", "9s", "2h", "6h"], "hero": ["ad", "6c", "7d", "10c", "kd"]},
+  "f03411s_102330.jpg": {"board": ["6c", "2c", "js", "5h", "10d"], "hero": ["7s", "jc", "5d", "7c", "8d"]}
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "frame": "f03034s_091020.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "5c",
+   "jc",
+   "9s",
+   "2h",
+   "6h"
+  ],
+  "hero": [
+   "7h",
+   "6c",
+   "7d",
+   "kd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    7,
+    11,
+    9,
+    6
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [
+   {
+    "role": "hero",
+    "start": 523,
+    "why": "no glyph",
+    "loose": null
+   }
+  ],
+  "bright": {
+   "hero": 122.0
+  }
+ }
+]

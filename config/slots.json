@@ -1,0 +1,17 @@
+{
+  "_comment": "Fixed table layout, in pixels of the cropped frames under dataset/raw (744x1130). Measured by bright-card segmentation across 30 frames: board slots sit at x=156/247/338/429/520 with 91 px pitch, the hero fan at x=428/460/492/524/556 with 32 px pitch (each card shows a ~32 px sliver of its left edge, which is why the corner index pip stays readable under the overlap).",
+  "board": {
+    "y": [427, 549],
+    "x": [[156, 228], [247, 319], [338, 410], [429, 501], [520, 592]],
+    "card_w": 72,
+    "pitch": 91,
+    "max_cards": 5
+  },
+  "hero": {
+    "y": [983, 1107],
+    "x": [[428, 503], [460, 535], [492, 567], [524, 599], [556, 631]],
+    "card_w": 75,
+    "pitch": 32,
+    "max_cards": 5
+  }
+}

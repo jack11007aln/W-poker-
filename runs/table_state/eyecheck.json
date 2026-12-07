@@ -1,0 +1,280 @@
+[
+ {
+  "frame": "f00780s_023400.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "8d",
+   "3d",
+   "ah",
+   "7s",
+   "5c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "dropped": [
+   {
+    "role": "hero",
+    "start": 492,
+    "why": "no glyph",
+    "loose": null
+   }
+  ],
+  "bright": {
+   "board": 45.0
+  },
+  "reads": [
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8d",
+    "start": 432,
+    "pipx": 435,
+    "dy": null,
+    "conf": 0.961
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "3d",
+    "start": 463,
+    "pipx": 466,
+    "dy": null,
+    "conf": 0.904
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "ah",
+    "start": 494,
+    "pipx": 497,
+    "dy": null,
+    "conf": 0.262
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7s",
+    "start": 529,
+    "pipx": 532,
+    "dy": null,
+    "conf": 0.898
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "5c",
+    "start": 561,
+    "pipx": 564,
+    "dy": null,
+    "conf": 0.915
+   }
+  ]
+ },
+ {
+  "frame": "f00703s_021090.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "5c",
+   "ad",
+   "4c",
+   "ah",
+   "7s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "dropped": [],
+  "bright": {
+   "board": 45.0
+  },
+  "reads": [
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "5c",
+    "start": 433,
+    "pipx": 436,
+    "dy": null,
+    "conf": 0.998
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "ad",
+    "start": 461,
+    "pipx": 464,
+    "dy": null,
+    "conf": 0.867
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "4c",
+    "start": 495,
+    "pipx": 498,
+    "dy": null,
+    "conf": 0.396
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "ah",
+    "start": 523,
+    "pipx": 530,
+    "dy": 0,
+    "conf": 0.298
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7s",
+    "start": 561,
+    "pipx": 564,
+    "dy": null,
+    "conf": 1.0
+   }
+  ]
+ },
+ {
+  "frame": "f02866s_085980.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "6d",
+   "ks",
+   "ah",
+   "5d",
+   "9c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "dropped": [],
+  "bright": {
+   "board": 45.0
+  },
+  "reads": [
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "6d",
+    "start": 432,
+    "pipx": 435,
+    "dy": null,
+    "conf": 0.901
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "ks",
+    "start": 459,
+    "pipx": 469,
+    "dy": 0,
+    "conf": 0.715
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "ah",
+    "start": 491,
+    "pipx": 498,
+    "dy": 0,
+    "conf": 0.299
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "5d",
+    "start": 528,
+    "pipx": 531,
+    "dy": null,
+    "conf": 0.942
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "9c",
+    "start": 561,
+    "pipx": 564,
+    "dy": null,
+    "conf": 0.912
+   }
+  ]
+ },
+ {
+  "frame": "f03141s_094230.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "3h",
+   "7c",
+   "10c",
+   "10d",
+   "6s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "dropped": [
+   {
+    "role": "hero",
+    "start": 491,
+    "why": "no glyph",
+    "loose": null
+   }
+  ],
+  "bright": {
+   "board": 45.0
+  },
+  "reads": [
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "3h",
+    "start": 432,
+    "pipx": 435,
+    "dy": null,
+    "conf": 0.996
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7c",
+    "start": 465,
+    "pipx": 468,
+    "dy": null,
+    "conf": 0.902
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "10c",
+    "start": 491,
+    "pipx": 494,
+    "dy": null,
+    "conf": 0.905
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "10d",
+    "start": 523,
+    "pipx": 526,
+    "dy": null,
+    "conf": 0.993
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "6s",
+    "start": 561,
+    "pipx": 564,
+    "dy": null,
+    "conf": 0.999
+   }
+  ]
+ }
+]

@@ -1,0 +1,1148 @@
+[
+ {
+  "frame": "f00203s_006090.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "ac"
+  ],
+  "hero": [
+   "8d",
+   "8c",
+   "qs",
+   "4h",
+   "ad"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "dropped": [
+   {
+    "role": "hero",
+    "start": 579,
+    "why": "over five",
+    "loose": "4h"
+   }
+  ],
+  "bright": {},
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "ac",
+    "start": 160,
+    "pipx": 163,
+    "dy": null,
+    "conf": 0.938
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8d",
+    "start": 432,
+    "pipx": 435,
+    "dy": null,
+    "conf": 0.961
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8c",
+    "start": 465,
+    "pipx": 468,
+    "dy": null,
+    "conf": 0.818
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "qs",
+    "start": 495,
+    "pipx": 498,
+    "dy": null,
+    "conf": 0.542
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "4h",
+    "start": 528,
+    "pipx": 531,
+    "dy": null,
+    "conf": 0.789
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "ad",
+    "start": 557,
+    "pipx": 560,
+    "dy": null,
+    "conf": 0.966
+   }
+  ]
+ },
+ {
+  "frame": "f00424s_012720.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "3h",
+   "10h",
+   "7s"
+  ],
+  "hero": [
+   "6d",
+   "5c",
+   "9c",
+   "8s",
+   "jc"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "high card",
+  "hand_code": [
+   0,
+   [
+    11,
+    10,
+    9,
+    7,
+    3
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {},
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "3h",
+    "start": 159,
+    "pipx": 166,
+    "dy": 0,
+    "conf": 0.999
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "10h",
+    "start": 250,
+    "pipx": 253,
+    "dy": 0,
+    "conf": 0.64
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "7s",
+    "start": 344,
+    "pipx": 347,
+    "dy": null,
+    "conf": 0.854
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "6d",
+    "start": 432,
+    "pipx": 435,
+    "dy": null,
+    "conf": 0.901
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "5c",
+    "start": 465,
+    "pipx": 468,
+    "dy": null,
+    "conf": 1.0
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "9c",
+    "start": 497,
+    "pipx": 500,
+    "dy": null,
+    "conf": 0.956
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8s",
+    "start": 523,
+    "pipx": 533,
+    "dy": 0,
+    "conf": 0.818
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "jc",
+    "start": 560,
+    "pipx": 563,
+    "dy": null,
+    "conf": 0.959
+   }
+  ]
+ },
+ {
+  "frame": "f01199s_035970.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "2c",
+   "js",
+   "ah",
+   "4c"
+  ],
+  "hero": [
+   "7s",
+   "2h",
+   "7h",
+   "4d",
+   "3h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    4,
+    2,
+    14
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {},
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "2c",
+    "start": 161,
+    "pipx": 164,
+    "dy": null,
+    "conf": 0.954
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "js",
+    "start": 253,
+    "pipx": 256,
+    "dy": null,
+    "conf": 0.995
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "ah",
+    "start": 341,
+    "pipx": 344,
+    "dy": 0,
+    "conf": 0.852
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7s",
+    "start": 433,
+    "pipx": 436,
+    "dy": null,
+    "conf": 1.0
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "4c",
+    "start": 435,
+    "pipx": 438,
+    "dy": null,
+    "conf": 0.996
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "2h",
+    "start": 464,
+    "pipx": 467,
+    "dy": null,
+    "conf": 0.999
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7h",
+    "start": 496,
+    "pipx": 499,
+    "dy": null,
+    "conf": 0.999
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "4d",
+    "start": 527,
+    "pipx": 530,
+    "dy": null,
+    "conf": 0.858
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "3h",
+    "start": 560,
+    "pipx": 563,
+    "dy": null,
+    "conf": 0.999
+   }
+  ]
+ },
+ {
+  "frame": "f01908s_057240.jpg",
+  "cards": 10,
+  "readable": 5,
+  "board": [
+   "9h",
+   "9c",
+   "4s",
+   "js",
+   "qc"
+  ],
+  "hero": [],
+  "backs": 5,
+  "junk": 0,
+  "board_hand": "one pair",
+  "hand_note": "hero unread",
+  "dropped": [],
+  "bright": {
+   "hero": 141.0
+  },
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "9h",
+    "start": 156,
+    "pipx": 166,
+    "dy": 0,
+    "conf": 0.955
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "9c",
+    "start": 253,
+    "pipx": 256,
+    "dy": null,
+    "conf": 0.996
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "4s",
+    "start": 337,
+    "pipx": 347,
+    "dy": 0,
+    "conf": 0.684
+   },
+   {
+    "role": "hero",
+    "kind": "back",
+    "code": null,
+    "start": 428,
+    "pipx": null,
+    "dy": 16,
+    "conf": 0.0
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "js",
+    "start": 435,
+    "pipx": 438,
+    "dy": null,
+    "conf": 0.999
+   },
+   {
+    "role": "hero",
+    "kind": "back",
+    "code": null,
+    "start": 460,
+    "pipx": null,
+    "dy": 16,
+    "conf": 0.0
+   },
+   {
+    "role": "hero",
+    "kind": "back",
+    "code": null,
+    "start": 492,
+    "pipx": null,
+    "dy": 16,
+    "conf": 0.0
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "qc",
+    "start": 523,
+    "pipx": 526,
+    "dy": null,
+    "conf": 0.68
+   },
+   {
+    "role": "hero",
+    "kind": "back",
+    "code": null,
+    "start": 524,
+    "pipx": null,
+    "dy": 16,
+    "conf": 0.0
+   },
+   {
+    "role": "hero",
+    "kind": "back",
+    "code": null,
+    "start": 556,
+    "pipx": null,
+    "dy": 16,
+    "conf": 0.0
+   }
+  ]
+ },
+ {
+  "frame": "f02044s_061320.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "2c",
+   "ks",
+   "2s",
+   "ad",
+   "2h"
+  ],
+  "hero": [
+   "10s",
+   "qh",
+   "9h",
+   "7h",
+   "9s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "full house",
+  "hand_code": [
+   6,
+   [
+    2,
+    9
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {},
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "2c",
+    "start": 162,
+    "pipx": 165,
+    "dy": null,
+    "conf": 0.955
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "ks",
+    "start": 246,
+    "pipx": 257,
+    "dy": 0,
+    "conf": 0.999
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "2s",
+    "start": 337,
+    "pipx": 347,
+    "dy": 0,
+    "conf": 0.607
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "10s",
+    "start": 428,
+    "pipx": 431,
+    "dy": 0,
+    "conf": 1.0
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "ad",
+    "start": 430,
+    "pipx": 433,
+    "dy": null,
+    "conf": 0.814
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "qh",
+    "start": 459,
+    "pipx": 466,
+    "dy": 0,
+    "conf": 0.999
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "9h",
+    "start": 497,
+    "pipx": 500,
+    "dy": null,
+    "conf": 0.997
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "2h",
+    "start": 525,
+    "pipx": 528,
+    "dy": null,
+    "conf": 0.952
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7h",
+    "start": 528,
+    "pipx": 531,
+    "dy": null,
+    "conf": 0.901
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "9s",
+    "start": 561,
+    "pipx": 564,
+    "dy": null,
+    "conf": 1.0
+   }
+  ]
+ },
+ {
+  "frame": "f02139s_064170.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "ad",
+   "7d",
+   "kc",
+   "2c"
+  ],
+  "hero": [
+   "as",
+   "8s",
+   "4c",
+   "8h",
+   "qc"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    14,
+    13,
+    12,
+    7
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {},
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "ad",
+    "start": 159,
+    "pipx": 162,
+    "dy": 0,
+    "conf": 0.657
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "7d",
+    "start": 250,
+    "pipx": 256,
+    "dy": 0,
+    "conf": 0.984
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "kc",
+    "start": 343,
+    "pipx": 346,
+    "dy": null,
+    "conf": 0.938
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "as",
+    "start": 430,
+    "pipx": 433,
+    "dy": null,
+    "conf": 1.0
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "2c",
+    "start": 435,
+    "pipx": 438,
+    "dy": null,
+    "conf": 0.938
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8s",
+    "start": 465,
+    "pipx": 468,
+    "dy": null,
+    "conf": 0.825
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "4c",
+    "start": 497,
+    "pipx": 500,
+    "dy": null,
+    "conf": 1.0
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8h",
+    "start": 527,
+    "pipx": 530,
+    "dy": 0,
+    "conf": 0.237
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "qc",
+    "start": 555,
+    "pipx": 563,
+    "dy": 0,
+    "conf": 0.999
+   }
+  ]
+ },
+ {
+  "frame": "f02333s_069990.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "6d",
+   "9d",
+   "8h",
+   "jc"
+  ],
+  "hero": [
+   "8h",
+   "2h",
+   "3h",
+   "5d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    8,
+    11,
+    9,
+    5
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [
+   {
+    "role": "hero",
+    "start": 431,
+    "why": "no glyph",
+    "loose": null
+   }
+  ],
+  "bright": {},
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "6d",
+    "start": 161,
+    "pipx": 164,
+    "dy": null,
+    "conf": 0.96
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "9d",
+    "start": 252,
+    "pipx": 255,
+    "dy": null,
+    "conf": 0.996
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "8h",
+    "start": 341,
+    "pipx": 348,
+    "dy": 0,
+    "conf": 0.999
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "jc",
+    "start": 435,
+    "pipx": 438,
+    "dy": null,
+    "conf": 0.999
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8h",
+    "start": 463,
+    "pipx": 466,
+    "dy": 0,
+    "conf": 0.232
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "2h",
+    "start": 496,
+    "pipx": 499,
+    "dy": null,
+    "conf": 0.997
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "3h",
+    "start": 528,
+    "pipx": 531,
+    "dy": null,
+    "conf": 0.997
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "5d",
+    "start": 560,
+    "pipx": 563,
+    "dy": null,
+    "conf": 0.98
+   }
+  ]
+ },
+ {
+  "frame": "f02935s_088050.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "qd",
+   "7d",
+   "6s",
+   "4s",
+   "ad"
+  ],
+  "hero": [
+   "7h",
+   "8h",
+   "5h",
+   "10c",
+   "as"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    8
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {},
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "qd",
+    "start": 156,
+    "pipx": 163,
+    "dy": 0,
+    "conf": 0.998
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "7d",
+    "start": 250,
+    "pipx": 256,
+    "dy": 0,
+    "conf": 0.984
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "6s",
+    "start": 344,
+    "pipx": 347,
+    "dy": null,
+    "conf": 0.916
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7h",
+    "start": 432,
+    "pipx": 435,
+    "dy": null,
+    "conf": 0.999
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "4s",
+    "start": 435,
+    "pipx": 438,
+    "dy": null,
+    "conf": 0.629
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8h",
+    "start": 463,
+    "pipx": 469,
+    "dy": 0,
+    "conf": 0.999
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "5h",
+    "start": 497,
+    "pipx": 500,
+    "dy": null,
+    "conf": 0.916
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "ad",
+    "start": 521,
+    "pipx": 524,
+    "dy": null,
+    "conf": 0.825
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "10c",
+    "start": 523,
+    "pipx": 526,
+    "dy": null,
+    "conf": 0.999
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "as",
+    "start": 558,
+    "pipx": 561,
+    "dy": null,
+    "conf": 0.575
+   }
+  ]
+ },
+ {
+  "frame": "f03034s_091020.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "5c",
+   "jc",
+   "9s",
+   "2h",
+   "6h"
+  ],
+  "hero": [
+   "7h",
+   "6c",
+   "7d",
+   "10c",
+   "kd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    7,
+    11,
+    9,
+    6
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {
+   "hero": 122.0
+  },
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "5c",
+    "start": 162,
+    "pipx": 165,
+    "dy": null,
+    "conf": 0.959
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "jc",
+    "start": 253,
+    "pipx": 256,
+    "dy": null,
+    "conf": 0.999
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "9s",
+    "start": 344,
+    "pipx": 347,
+    "dy": null,
+    "conf": 0.922
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7h",
+    "start": 428,
+    "pipx": 433,
+    "dy": 16,
+    "conf": 0.08
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "2h",
+    "start": 434,
+    "pipx": 437,
+    "dy": null,
+    "conf": 0.931
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "6c",
+    "start": 465,
+    "pipx": 468,
+    "dy": null,
+    "conf": 0.853
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7d",
+    "start": 496,
+    "pipx": 499,
+    "dy": null,
+    "conf": 0.914
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "10c",
+    "start": 524,
+    "pipx": 527,
+    "dy": null,
+    "conf": 0.837
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "6h",
+    "start": 526,
+    "pipx": 529,
+    "dy": null,
+    "conf": 0.992
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "kd",
+    "start": 560,
+    "pipx": 563,
+    "dy": null,
+    "conf": 0.922
+   }
+  ]
+ },
+ {
+  "frame": "f03411s_102330.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "6c",
+   "2c",
+   "js",
+   "5h",
+   "10d"
+  ],
+  "hero": [
+   "7s",
+   "jc",
+   "5d",
+   "7c",
+   "8d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    11,
+    5,
+    10
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [],
+  "bright": {},
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "6c",
+    "start": 162,
+    "pipx": 165,
+    "dy": null,
+    "conf": 0.96
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "2c",
+    "start": 253,
+    "pipx": 256,
+    "dy": null,
+    "conf": 0.94
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "js",
+    "start": 344,
+    "pipx": 347,
+    "dy": null,
+    "conf": 0.998
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7s",
+    "start": 433,
+    "pipx": 436,
+    "dy": null,
+    "conf": 1.0
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "5h",
+    "start": 435,
+    "pipx": 438,
+    "dy": null,
+    "conf": 0.997
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "jc",
+    "start": 465,
+    "pipx": 468,
+    "dy": null,
+    "conf": 1.0
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "5d",
+    "start": 496,
+    "pipx": 499,
+    "dy": null,
+    "conf": 0.941
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "10d",
+    "start": 523,
+    "pipx": 526,
+    "dy": 0,
+    "conf": 0.588
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "7c",
+    "start": 529,
+    "pipx": 532,
+    "dy": null,
+    "conf": 0.9
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8d",
+    "start": 560,
+    "pipx": 563,
+    "dy": null,
+    "conf": 0.999
+   }
+  ]
+ }
+]

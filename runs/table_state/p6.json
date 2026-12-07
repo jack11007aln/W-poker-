@@ -1,0 +1,108 @@
+[
+ {
+  "frame": "f01746s_052380.jpg",
+  "cards": 7,
+  "readable": 7,
+  "board": [
+   "js",
+   "qs",
+   "7s"
+  ],
+  "hero": [
+   "6h",
+   "5d",
+   "8d",
+   "2s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "high card",
+  "hand_code": [
+   0,
+   [
+    12,
+    11,
+    8,
+    7,
+    6
+   ]
+  ],
+  "hand_from": 5,
+  "dropped": [
+   {
+    "role": "hero",
+    "start": 428,
+    "why": "no glyph",
+    "loose": null
+   }
+  ],
+  "bright": {
+   "hero": 123.0
+  },
+  "reads": [
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "js",
+    "start": 162,
+    "pipx": 165,
+    "dy": null,
+    "conf": 0.991
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "qs",
+    "start": 251,
+    "pipx": 254,
+    "dy": null,
+    "conf": 0.996
+   },
+   {
+    "role": "board",
+    "kind": "faceup",
+    "code": "7s",
+    "start": 344,
+    "pipx": 347,
+    "dy": null,
+    "conf": 0.854
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "6h",
+    "start": 465,
+    "pipx": 468,
+    "dy": null,
+    "conf": 0.806
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "5d",
+    "start": 496,
+    "pipx": 499,
+    "dy": null,
+    "conf": 0.901
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "8d",
+    "start": 528,
+    "pipx": 531,
+    "dy": null,
+    "conf": 0.912
+   },
+   {
+    "role": "hero",
+    "kind": "faceup",
+    "code": "2s",
+    "start": 556,
+    "pipx": 564,
+    "dy": 0,
+    "conf": 0.888
+   }
+  ]
+ }
+]
