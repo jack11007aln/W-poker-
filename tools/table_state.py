@@ -89,6 +89,14 @@ ap.add_argument("--slot-veto", choices=("off", "on"), default="off",
                      "onto the card beside it (f02333: slot@431,dy8 invented 7c, conf 0.187). Measured, and "
                      "it costs more than it fixes: audit drops 83->81/86 and the 40-frame sample loses 12 of "
                      "270 reads, because those tries also recover real cards in a staggered fan. off = default")
+ap.add_argument("--x-shift", default="0",
+                help="horizontal tries (px) for a slot window, mirroring --y-shift. The slot grid is a fixed "
+                     "pixel column, but a fanned hero hand slides across columns, so the window can straddle "
+                     "two cards and its corner crop holds half of one glyph and half of the next -- the crops "
+                     "the labeller marks junk, and where the invented cards come from (the same K-heart corner "
+                     "read 9h then kd at f00373/f00123/f02483, three unrelated frames). With more than one "
+                     "offset the slot keeps the candidate whose rank glyph is most completely inside its crop "
+                     "instead of the first one that returned a rank.")
 ap.add_argument("--card-wp", choices=("band", "patch"), default="patch",
                 help="what a corner patch's paper brightness is measured against. band (default) = the whole "
                      "hero/board band's white point; patch = that crop's own white point. When hero WINS the "
@@ -138,6 +146,7 @@ PATCHES = []      # --dump-patches: the corner patches seen while reading the cu
 CORNERS = []      # (role, px0, y_abs) of every rank corner the pip pass located, read or refused
 CURFRAME = [""]   # ... plus the frame they came from, which the helpers below do not otherwise know
 YSHIFT = [int(v) for v in args.y_shift.split(",") if v.strip() != ""]
+XSHIFT = [int(v) for v in args.x_shift.split(",") if v.strip() != ""]
 SLOTS = None
 if args.slots and os.path.isfile(args.slots):
     with open(args.slots, encoding="utf-8") as fh:
@@ -287,6 +296,22 @@ def clipped_glyph(patch, edge=1):
     return (x <= edge or x + w >= pw - edge), rb
 
 
+def glyph_margin(patch):
+    """How completely the rank glyph sits inside this crop: the smaller of its left/right paper margin.
+
+    The counterpart to clipped_glyph used as a *choice* rather than a veto. When several window offsets all
+    return a rank, the one whose glyph has paper on both sides is the crop that actually shows the card's
+    corner, while a window straddling two cards yields a glyph pressed against a border. Scoring is safer
+    than rejecting: --clip-gate measured 187/217 because edge-touching ink is normal in correct crops too,
+    but among candidates for the SAME slot the most centred glyph is still the best one to read.
+    """
+    rb = glyph.rank_bbox(glyph.components(patch)[1])
+    if rb is None:
+        return -1.0
+    x, _y, w, _h = rb
+    return float(min(x, patch.shape[1] - (x + w)))
+
+
 def note_patch(patch, role, where, verdict):
     """--dump-patches: keep the exact array the matcher looked at, verdict attached.
 
@@ -397,6 +422,7 @@ def read_frame(nm):
                 cw = sx1 - sx0
                 ch = int(y1 - y0)
                 c, dy_used, back, patch = None, 0, False, None
+                best = -1.0          # glyph completeness of the best faceup candidate under --x-shift
                 # Anchor choice: the pip pass has already found where this card's rank corner really
                 # is, and in the hero fan that can be 30-50 px below the calibrated row. Re-anchoring
                 # on it (corner_of(bx, cw, ay, ay+ch) with ay/bx backed off by the 0.05 offsets)
@@ -422,11 +448,11 @@ def read_frame(nm):
                 # The rows slide vertically as well as horizontally, and the bottom of the hero fan
                 # is clipped by the frame edge and by result banners, so a slot that yields no glyph
                 # at the calibrated y gets a few vertical tries before it is called empty.
-                for dy in YSHIFT:
+                for dy, dx in [(d, 0) for d in YSHIFT] if len(XSHIFT) == 1 else [(d, e) for d in YSHIFT for e in XSHIFT]:
                     if ay is not None and dy != 0 and args.slot_veto == "on":
                         break   # this slot's corner was already located by the pip pass; a vertical try
                         # here cuts the index out of the card beside it (f02333 slot@431,dy8 -> invented 7c)
-                    bx = sx0 if ax is None else ax
+                    bx = (sx0 if ax is None else ax) + dx
                     by = (gy + dy) if gy is not None else (y0 + dy)
                     ry0, ry1 = max(0, int(by)), min(H, int(by + ch))
                     rect = bgr[ry0:ry1, max(0, int(bx)):min(W, int(bx + cw))]
@@ -454,14 +480,22 @@ def read_frame(nm):
                         # the ink mask and the template bank are calibrated on white paper
                         patch = np.clip(patch.astype(np.float32) * (235.0 / ref), 0, 255).astype(np.uint8)
                     trial = classify(patch)
-                    note_patch(patch, role, f"slot@{int(sx0)},dy{dy}", trial)
+                    note_patch(patch, role, f"slot@{int(sx0)},dy{dy},dx{dx}", trial)
                     if trial["kind"] == "faceup" and args.clip_gate == "on" and clipped_glyph(patch)[0]:
                         DIAG.append({"role": role, "start": int(sx0), "why": "clipped glyph",
                                      "dy": dy, "read": trial.get("rank") and trial["rank"] + (trial.get("suit") or "?")[:1]})
                         continue   # ink runs out of the crop: this window straddles two cards, refuse the read
                     if trial["kind"] == "faceup":
-                        c, dy_used = trial, dy
-                        break
+                        if len(XSHIFT) == 1:
+                            c, dy_used = trial, dy
+                            break
+                        # Several offsets read a rank: keep the one whose glyph sits most completely inside
+                        # its crop, not the first one that answered. A straddling window still returns a
+                        # template, which is how a K-heart comes out as 9h on one frame and kd on another.
+                        m = glyph_margin(patch)
+                        if m > best:
+                            c, dy_used, best, patch = trial, dy, m, patch
+                        continue
                     if trial["kind"] == "back":
                         back, dy_used = True, dy
                 if c is None and back:
