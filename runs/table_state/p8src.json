@@ -1,0 +1,74 @@
+[
+ {
+  "frame": "f01271s_038130.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "ks",
+   "kh",
+   "kc"
+  ],
+  "hero": [
+   "kc",
+   "4c",
+   "ad",
+   "10d",
+   "6s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "four of a kind",
+  "hand_code": [
+   7,
+   [
+    13,
+    14
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f03034s_091020.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "5c",
+   "jc",
+   "9s",
+   "2h",
+   "6h"
+  ],
+  "hero": [
+   "9d",
+   "6c",
+   "7d",
+   "10c",
+   "kd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    9,
+    6,
+    11
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01488s_044640.jpg",
+  "cards": 5,
+  "readable": 3,
+  "board": [],
+  "hero": [
+   "2c",
+   "6h",
+   "3h"
+  ],
+  "backs": 2,
+  "junk": 0
+ }
+]
