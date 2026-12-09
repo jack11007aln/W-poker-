@@ -18,7 +18,7 @@ import os
 import subprocess
 import sys
 from collections import Counter
-from itertools import combinations
+from itertools import combinations, product
 
 import av
 import numpy as np
@@ -96,17 +96,23 @@ def table_state(names, tag):
 
 
 def plo_name(hero, board):
-    """Best PLO hand name for a hero: the client scores with exactly 2 hole cards + 3 board cards."""
+    """Best PLO hand name for a hero: the client scores with exactly 2 hole cards + 3 board cards.
+
+    A card whose suit could not be read comes back as a rank with "?" (15 frames in this clip do that). The
+    rating must not collapse to None for those: the rank is known, so the hand is scored over every suit the
+    card could be, which is what a player would say out loud — "nines full, assuming that heart holds".
+    Returns (hand_name, suit_was_guessed).
+    """
     if len(hero) != 5 or len(board) < 3:
         return None
     from hand_eval import HAND_NAME, RV, score5      # tools/hand_eval.py
 
     def parse(cards):
-        # stream codes are "10c"/"6c"/"ad" with no suit separator; score5 wants (rank_value, suit)
+        # stream codes are "10c"/"6c"/"ad"; score5 wants (rank_value, suit). Suit "?" -> rank only.
         out = []
         for c in cards:
             rank, suit = (c[:-1], c[-1])
-            if rank not in RV or suit not in "cdhs":
+            if rank not in RV:
                 return None
             out.append((RV[rank], suit))
         return out
@@ -114,9 +120,22 @@ def plo_name(hero, board):
     hs, bs = parse(hero), parse(board)
     if hs is None or bs is None:
         return None
-    best = max((score5(list(h) + list(b))
-                for h in combinations(hs, 2) for b in combinations(bs, 3)), key=lambda s: s[0])
-    return HAND_NAME[best[0]]
+    loose = [x for x in hs + bs if x[1] not in "cdhs"]
+    if len(loose) > 3:
+        return None            # too many unknown suits: any rating here is guesswork, not a read
+
+    def fill(cards):
+        unknown = [i for i, x in enumerate(cards) if x[1] not in "cdhs"]
+        for suits in product("cdhs", repeat=len(unknown)):
+            out = list(cards)
+            for i, s in zip(unknown, suits):
+                out[i] = (out[i][0], s)
+            yield out
+
+    best = max((score5(list(hh) + list(bb))
+                for hf in fill(hs) for bf in fill(bs)
+                for hh in combinations(hf, 2) for bb in combinations(bf, 3)), key=lambda s: s[0])
+    return HAND_NAME[best[0]], bool(loose)
 
 
 def segment(recs):
@@ -205,10 +224,8 @@ def main():
     with open(out_path, "w", encoding="utf-8") as fh:
         for rec in recs:
             # the hand is re-derived from the voted cards, so a corrected card changes the hand too
-            if len(rec["hero_v"]) == 5 and len(rec["board_v"]) >= 3:
-                rec["hand_v"] = plo_name(rec["hero_v"], rec["board_v"])
-            else:
-                rec["hand_v"] = rec["hand"]
+            rated = plo_name(rec["hero_v"], rec["board_v"]) if len(rec["hero_v"]) == 5 else None
+            rec["hand_v"], rec["hand_v_suit_guess"] = rated if rated else (rec["hand"], False)
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
             if rec.get("hand_v"):
                 n_hand += 1
@@ -217,6 +234,28 @@ def main():
                   f"hero={','.join(rec['hero_v']) or '-'} hand={rec.get('hand_v') or '-'} "
                   f"backs={rec['backs']} junk={rec['junk']}{mark}")
     print(f"-> {out_path}   ({len(recs)} frames, {n_hand} with a readable hand)")
+
+    # One record per HAND, not per frame. stream.jsonl is the audit trail; hands.jsonl is the product.
+    # "disagree" counts distinct single-frame hero reads inside the hand: 0 means the frames all agreed, so
+    # the hand is self-confirming and needs no human look; >0 is exactly where review effort should go.
+    hpath = os.path.join(RUNS, "hands.jsonl")
+    n_rated = 0
+    with open(hpath, "w", encoding="utf-8") as fh:
+        for i, h in enumerate(segment(recs)):
+            rep = max(h, key=lambda r: (len(r["board_v"]), len(r["hero_v"])))
+            rated = rep["hand_v"] if len(rep["hero_v"]) == 5 and len(rep["board_v"]) >= 3 else None
+            if rated:
+                n_rated += 1
+            tsec = lambda r: int(os.path.splitext(r["frame"])[0].split("_t")[-1]) if "_t" in r["frame"] else -1
+            fh.write(json.dumps({"hand": i, "t0": tsec(h[0]), "t1": tsec(h[-1]),
+                                 "frames": len(h), "hero": rep["hero_v"], "board": rep["board_v"],
+                                 "hand_name": rated,
+                                 "suit_guess": rep.get("hand_v_suit_guess", False),
+                                 "disagree": len({tuple(r["hero"]) for r in h}),
+                                 "backs": sum(r["backs"] for r in h),
+                                 "junk": sum(r["junk"] for r in h),
+                                 "frames_seen": [r["frame"] for r in h]}, ensure_ascii=False) + "\n")
+    print(f"-> {hpath}   ({len(segment(recs))} hands, {n_rated} rated)")
 
 
 if __name__ == "__main__":
