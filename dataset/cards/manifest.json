@@ -10,7 +10,7 @@
  "slots": 5564,
  "skipped_slots": 0,
  "skipped_other_class": 83,
- "unique": 721,
+ "unique": 727,
  "patches": [
   {
    "hash": "4cecfcfcccec3c0c",
@@ -1635,7 +1635,7 @@
   {
    "hash": "63676e2e67630a0e",
    "id": "p00363",
-   "count": 14,
+   "count": 15,
    "srcs": [
     "f01586s_047580.jpg#0",
     "f01784s_053520.jpg#0",
@@ -3015,7 +3015,7 @@
   {
    "hash": "656d5d196d67191d",
    "id": "p00266",
-   "count": 5,
+   "count": 7,
    "srcs": [
     "f01040s_031200.jpg#0",
     "f01044s_031320.jpg#0",
@@ -5557,7 +5557,7 @@
   {
    "hash": "1c2c2c0c1c38181c",
    "id": "p00081",
-   "count": 4,
+   "count": 5,
    "srcs": [
     "f00338s_010140.jpg#0"
    ],
@@ -9037,7 +9037,7 @@
   {
    "hash": "0d0e1f0f0c000000",
    "id": "p00676",
-   "count": 26,
+   "count": 28,
    "srcs": [
     "f00203s_006090.jpg#board#pip@161,469"
    ],
@@ -9051,7 +9051,7 @@
   {
    "hash": "3130303020202020",
    "id": "p00680",
-   "count": 16,
+   "count": 17,
    "srcs": [
     "f00203s_006090.jpg#hero#pip@546,1040"
    ],
@@ -9065,7 +9065,7 @@
   {
    "hash": "3030303030301e0a",
    "id": "p00681",
-   "count": 8,
+   "count": 9,
    "srcs": [
     "f00203s_006090.jpg#hero#pip@481,1057"
    ],
@@ -9079,7 +9079,7 @@
   {
    "hash": "2020602020301f21",
    "id": "p00682",
-   "count": 8,
+   "count": 10,
    "srcs": [
     "f00203s_006090.jpg#hero#pip@514,1058"
    ],
@@ -9107,7 +9107,7 @@
   {
    "hash": "9d1e361e80000080",
    "id": "p00686",
-   "count": 3,
+   "count": 4,
    "srcs": [
     "f00424s_012720.jpg#hero#pip@560,1021"
    ],
@@ -9177,7 +9177,7 @@
   {
    "hash": "9030303010101010",
    "id": "p00693",
-   "count": 9,
+   "count": 12,
    "srcs": [
     "f02044s_061320.jpg#hero#pip@480,1039"
    ],
@@ -9191,7 +9191,7 @@
   {
    "hash": "202060202030180f",
    "id": "p00694",
-   "count": 4,
+   "count": 5,
    "srcs": [
     "f02044s_061320.jpg#hero#pip@450,1058"
    ],
@@ -9261,7 +9261,7 @@
   {
    "hash": "0303010000030303",
    "id": "p00700",
-   "count": 9,
+   "count": 10,
    "srcs": [
     "f02333s_069990.jpg#hero#pip@579,1038"
    ],
@@ -9275,7 +9275,7 @@
   {
    "hash": "4a0e0f0c08000000",
    "id": "p00702",
-   "count": 6,
+   "count": 8,
    "srcs": [
     "f02935s_088050.jpg#board#pip@525,470"
    ],
@@ -9331,7 +9331,7 @@
   {
    "hash": "991d1f1d01010101",
    "id": "p00711",
-   "count": 3,
+   "count": 4,
    "srcs": [
     "f02044s_061320.jpg#hero#pip@433,1022"
    ],
@@ -9471,7 +9471,7 @@
   {
    "hash": "25270d9981018181",
    "id": "p00721",
-   "count": 2,
+   "count": 5,
    "srcs": [
     "f00120s_003600.jpg#hero#pip@432,1022"
    ],
@@ -9485,7 +9485,7 @@
   {
    "hash": "4d4d59594d6d6d0d",
    "id": "p00722",
-   "count": 2,
+   "count": 5,
    "srcs": [
     "f00120s_003600.jpg#hero#slot@431,dy0"
    ],
@@ -9499,7 +9499,7 @@
   {
    "hash": "794d4d6d0d191103",
    "id": "p00723",
-   "count": 1,
+   "count": 4,
    "srcs": [
     "f00373s_011190.jpg#hero#slot@463,dy16"
    ],
@@ -9663,8 +9663,92 @@
    "freq_rank": 734,
    "seen_as": "faceup",
    "predicted": "6h"
+  },
+  {
+   "hash": "9f276767279e6870",
+   "id": "p00735",
+   "count": 1,
+   "srcs": [
+    "f02483s_074490.jpg#board#pip@534,433"
+   ],
+   "w": 29,
+   "h": 49,
+   "k": 1,
+   "freq_rank": 735,
+   "seen_as": "unsure",
+   "predicted": null
+  },
+  {
+   "hash": "171e0e1c18000000",
+   "id": "p00736",
+   "count": 1,
+   "srcs": [
+    "f02483s_074490.jpg#board#pip@163,470"
+   ],
+   "w": 29,
+   "h": 49,
+   "k": 1,
+   "freq_rank": 736,
+   "seen_as": "faceup",
+   "predicted": "a?"
+  },
+  {
+   "hash": "1c248c042c181c0e",
+   "id": "p00737",
+   "count": 1,
+   "srcs": [
+    "f02483s_074490.jpg#hero#pip@433,989"
+   ],
+   "w": 30,
+   "h": 50,
+   "k": 1,
+   "freq_rank": 737,
+   "seen_as": "faceup",
+   "predicted": "5s"
+  },
+  {
+   "hash": "676d3d2d67191d37",
+   "id": "p00738",
+   "count": 1,
+   "srcs": [
+    "f00863s_025890.jpg#hero#pip@528,990"
+   ],
+   "w": 30,
+   "h": 50,
+   "k": 1,
+   "freq_rank": 738,
+   "seen_as": "unsure",
+   "predicted": null
+  },
+  {
+   "hash": "1030301010180f89",
+   "id": "p00739",
+   "count": 1,
+   "srcs": [
+    "f00863s_025890.jpg#hero#pip@543,1057"
+   ],
+   "w": 30,
+   "h": 50,
+   "k": 1,
+   "freq_rank": 739,
+   "seen_as": "unsure",
+   "predicted": null
+  },
+  {
+   "hash": "4d59594d51191d99",
+   "id": "p00740",
+   "count": 1,
+   "srcs": [
+    "f00863s_025890.jpg#hero#slot@495,dy8"
+   ],
+   "w": 30,
+   "h": 49,
+   "k": 1,
+   "freq_rank": 740,
+   "seen_as": "faceup",
+   "predicted": "9d"
   }
  ],
- "appended_by_add_patches": 7,
+ "appended_by_add_patches": 6,
  "removed_rankless_add_patches": 16
 }
