@@ -163,9 +163,14 @@ def vote(recs):
                 elif k >= 2 or len(pool) == 1:
                     slots.append(top)
             r["hero_v"] = slots
+            # Board is voted as a whole readout, not per slot. Slot voting produced duplicated cards
+            # (vid_t03431 -> 6s,2d,6s,7s,4s): when frames disagree about how many board cards are visible,
+            # slot i of one frame is a different street position than slot i of another. Voting the complete
+            # board of the fullest frames keeps a board that was actually seen on the table.
             nb = max(len(x["board"]) for x in pool)
-            r["board_v"] = [Counter(x["board"][i] for x in pool if len(x["board"]) > i).most_common(1)[0][0]
-                            for i in range(nb)]
+            cands = [tuple(x["board"]) for x in pool if len(x["board"]) == nb]
+            top, k = Counter(cands).most_common(1)[0]
+            r["board_v"] = list(r["board"]) if (k * 2 <= len(cands) and len(r["board"]) == nb) else list(top)
     return recs
 
 
