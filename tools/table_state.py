@@ -74,8 +74,10 @@ ap.add_argument("--nn-back-white", type=float, default=0.10,
 ap.add_argument("--y-shift", default="0,-8,8,-16,16",
                 help="vertical tries (px) for a slot whose corner yields no glyph at the calibrated y; "
                      "pass --y-shift 0 to disable")
-ap.add_argument("--slot-anchor", choices=("band", "pip", "pip-y"), default="band",
-                help="what a slot fallback window is anchored on. pip (default): if the pip pass already found "
+ap.add_argument("--slot-anchor", choices=("band", "pip", "pip-y", "paper"), default="band",
+                help="what a slot fallback window is anchored on. band (default) = the calibrated row; "
+                     "paper = anchor y on the card's own top edge, read from the paper mask in the uncovered "
+                     "left strip of the slot; pip = if the pip pass already found "
                      "a rank corner near this slot, re-anchor the whole slot window on that corner, so the "
                      "--y-shift tries refine the right card. The hero fan is staggered vertically by up to "
                      "half a card height (f02333: card tops at y=988 to y=1040 against a calibrated row at "
@@ -231,6 +233,27 @@ def paper_frac(rect, wp):
     return float((((mx - mn) <= 45) & (mn > 0.55 * wp)).mean())
 
 
+def paper_top(bgr, x0, x1, ya, yb, wp, frac=0.5, run=6):
+    """Topmost row of card paper in a narrow column: the top edge of the card standing there.
+
+    Measure it in the strip the NEXT card does not cover (a fanned hand overlaps by more than half a
+    card, so only the left ~0.45*card_w of a slot is guaranteed to be this card's own paper). The
+    first row where that strip is paper for `run` consecutive rows is the card's top edge, which is
+    what the slot window should be anchored on: the calibrated row is off by up to half a card height
+    in a staggered fan, and a vertical try from the wrong row lands on the neighbouring card.
+    """
+    x0, x1, ya, yb = int(x0), int(x1), max(0, int(ya)), int(yb)
+    seg = bgr[ya:yb, x0:x1]
+    if seg.size == 0 or seg.shape[0] <= run:
+        return None
+    mn, mx = seg.min(axis=2).astype(np.int16), seg.max(axis=2).astype(np.int16)
+    rows = ((((mx - mn) <= 45) & (mn > 0.55 * wp))).mean(axis=1)
+    for i in range(len(rows) - run + 1):
+        if rows[i:i + run].min() >= frac:
+            return float(ya + i)
+    return None
+
+
 def note_patch(patch, role, where, verdict):
     """--dump-patches: keep the exact array the matcher looked at, verdict attached.
 
@@ -358,6 +381,11 @@ def read_frame(nm):
                         gy = None      # band mode: keep the calibrated row, use the corner only as a veto
                     else:
                         gy = ay
+                if args.slot_anchor == "paper":
+                    # Anchor y on where this card actually starts rather than on the calibrated row.
+                    top = paper_top(bgr, sx0, sx0 + max(12, int(0.45 * cw)), y0 - 0.35 * ch, y1, wp)
+                    if top is not None:
+                        gy = top
                 # The rows slide vertically as well as horizontally, and the bottom of the hero fan
                 # is clipped by the frame edge and by result banners, so a slot that yields no glyph
                 # at the calibrated y gets a few vertical tries before it is called empty.
