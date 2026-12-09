@@ -1,170 +1,170 @@
 [
  {
-  "id": "p00728",
-  "score": 100.0,
-  "why": "audited miss: unsure",
-  "pred_rank": "k",
-  "pred_suit": "club"
- },
- {
-  "id": "p00729",
-  "score": 100.0,
-  "why": "audited miss: unsure",
-  "pred_rank": null,
-  "pred_suit": null
- },
- {
-  "id": "p00730",
-  "score": 100.0,
-  "why": "audited miss: unsure",
-  "pred_rank": "k",
-  "pred_suit": "diamond"
- },
- {
-  "id": "p00731",
-  "score": 100.0,
-  "why": "audited miss: unsure",
-  "pred_rank": "k",
-  "pred_suit": "diamond"
- },
- {
-  "id": "p00732",
-  "score": 100.0,
-  "why": "audited miss: kc",
-  "pred_rank": "k",
-  "pred_suit": null
- },
- {
-  "id": "p00733",
-  "score": 100.0,
-  "why": "audited miss: 9d",
-  "pred_rank": null,
-  "pred_suit": "diamond"
- },
- {
-  "id": "p00734",
-  "score": 100.0,
-  "why": "audited miss: 6h",
-  "pred_rank": null,
-  "pred_suit": "heart"
- },
- {
-  "id": "p00180",
+  "id": "p00457",
   "score": 4.0,
-  "why": "rank 6 suit refused",
-  "pred_rank": "6",
+  "why": "rank a suit refused",
+  "pred_rank": "a",
   "pred_suit": null
  },
  {
-  "id": "p00608",
+  "id": "p00587",
   "score": 4.0,
-  "why": "rank 6 suit refused",
-  "pred_rank": "6",
+  "why": "rank a suit refused",
+  "pred_rank": "a",
   "pred_suit": null
  },
  {
-  "id": "p00422",
-  "score": 2.0,
-  "why": "clean",
-  "pred_rank": "j",
-  "pred_suit": "heart"
- },
- {
-  "id": "p00428",
-  "score": 0.0,
-  "why": "no glyph",
-  "pred_rank": null,
+  "id": "p00597",
+  "score": 4.0,
+  "why": "rank a suit refused",
+  "pred_rank": "a",
   "pred_suit": null
  },
  {
-  "id": "p00437",
-  "score": 0.0,
-  "why": "no glyph",
-  "pred_rank": null,
+  "id": "p00629",
+  "score": 4.0,
+  "why": "rank a suit refused",
+  "pred_rank": "a",
   "pred_suit": null
  },
  {
-  "id": "p00442",
-  "score": 0.0,
-  "why": "no glyph",
-  "pred_rank": null,
-  "pred_suit": "heart"
- },
- {
-  "id": "p00449",
+  "id": "p00617",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
   "pred_suit": "diamond"
  },
  {
-  "id": "p00499",
+  "id": "p00658",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
   "pred_suit": null
  },
  {
-  "id": "p00503",
+  "id": "p00071",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
-  "pred_suit": null
+  "pred_suit": "heart"
  },
  {
-  "id": "p00523",
+  "id": "p00072",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
   "pred_suit": "spade"
  },
  {
-  "id": "p00530",
+  "id": "p00083",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
-  "pred_suit": null
+  "pred_suit": "heart"
  },
  {
-  "id": "p00531",
+  "id": "p00087",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
-  "pred_suit": null
+  "pred_suit": "heart"
  },
  {
-  "id": "p00532",
+  "id": "p00088",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": "heart"
+ },
+ {
+  "id": "p00089",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": "heart"
+ },
+ {
+  "id": "p00093",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": "heart"
+ },
+ {
+  "id": "p00107",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": "heart"
+ },
+ {
+  "id": "p00112",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": "spade"
+ },
+ {
+  "id": "p00127",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
   "pred_suit": "diamond"
  },
  {
-  "id": "p00533",
+  "id": "p00128",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": "diamond"
+ },
+ {
+  "id": "p00135",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": "heart"
+ },
+ {
+  "id": "p00148",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": "heart"
+ },
+ {
+  "id": "p00163",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
   "pred_suit": null
  },
  {
-  "id": "p00548",
-  "score": 0.0,
-  "why": "no glyph",
-  "pred_rank": null,
-  "pred_suit": "spade"
- },
- {
-  "id": "p00563",
+  "id": "p00172",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
   "pred_suit": null
  },
  {
-  "id": "p00590",
+  "id": "p00173",
   "score": 0.0,
   "why": "no glyph",
   "pred_rank": null,
-  "pred_suit": "spade"
+  "pred_suit": null
+ },
+ {
+  "id": "p00174",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": null
+ },
+ {
+  "id": "p00175",
+  "score": 0.0,
+  "why": "no glyph",
+  "pred_rank": null,
+  "pred_suit": null
  }
 ]
