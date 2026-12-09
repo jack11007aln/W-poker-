@@ -10,7 +10,7 @@
  "slots": 5564,
  "skipped_slots": 0,
  "skipped_other_class": 83,
- "unique": 707,
+ "unique": 709,
  "patches": [
   {
    "hash": "4cecfcfcccec3c0c",
@@ -9037,7 +9037,7 @@
   {
    "hash": "0d0e1f0f0c000000",
    "id": "p00676",
-   "count": 25,
+   "count": 26,
    "srcs": [
     "f00203s_006090.jpg#board#pip@161,469"
    ],
@@ -9051,7 +9051,7 @@
   {
    "hash": "3130303020202020",
    "id": "p00680",
-   "count": 15,
+   "count": 16,
    "srcs": [
     "f00203s_006090.jpg#hero#pip@546,1040"
    ],
@@ -9065,7 +9065,7 @@
   {
    "hash": "3030303030301e0a",
    "id": "p00681",
-   "count": 6,
+   "count": 7,
    "srcs": [
     "f00203s_006090.jpg#hero#pip@481,1057"
    ],
@@ -9177,7 +9177,7 @@
   {
    "hash": "9030303010101010",
    "id": "p00693",
-   "count": 7,
+   "count": 8,
    "srcs": [
     "f02044s_061320.jpg#hero#pip@480,1039"
    ],
@@ -9261,7 +9261,7 @@
   {
    "hash": "0303010000030303",
    "id": "p00700",
-   "count": 7,
+   "count": 8,
    "srcs": [
     "f02333s_069990.jpg#hero#pip@579,1038"
    ],
@@ -9275,7 +9275,7 @@
   {
    "hash": "4a0e0f0c08000000",
    "id": "p00702",
-   "count": 3,
+   "count": 4,
    "srcs": [
     "f02935s_088050.jpg#board#pip@525,470"
    ],
@@ -9465,6 +9465,34 @@
    "h": 49,
    "k": 1,
    "freq_rank": 720,
+   "seen_as": "unsure",
+   "predicted": null
+  },
+  {
+   "hash": "25270d9981018181",
+   "id": "p00721",
+   "count": 1,
+   "srcs": [
+    "f00120s_003600.jpg#hero#pip@432,1022"
+   ],
+   "w": 30,
+   "h": 50,
+   "k": 1,
+   "freq_rank": 721,
+   "seen_as": "unsure",
+   "predicted": null
+  },
+  {
+   "hash": "4d4d59594d6d6d0d",
+   "id": "p00722",
+   "count": 1,
+   "srcs": [
+    "f00120s_003600.jpg#hero#slot@431,dy0"
+   ],
+   "w": 30,
+   "h": 49,
+   "k": 1,
+   "freq_rank": 722,
    "seen_as": "unsure",
    "predicted": null
   }
