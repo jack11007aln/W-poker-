@@ -17,6 +17,8 @@ import json
 import os
 import subprocess
 import sys
+from collections import Counter
+from itertools import combinations
 
 import av
 import numpy as np
@@ -93,6 +95,80 @@ def table_state(names, tag):
     return recs
 
 
+def plo_name(hero, board):
+    """Best PLO hand name for a hero: the client scores with exactly 2 hole cards + 3 board cards."""
+    if len(hero) != 5 or len(board) < 3:
+        return None
+    from hand_eval import HAND_NAME, RV, score5      # tools/hand_eval.py
+
+    def parse(cards):
+        # stream codes are "10c"/"6c"/"ad" with no suit separator; score5 wants (rank_value, suit)
+        out = []
+        for c in cards:
+            rank, suit = (c[:-1], c[-1])
+            if rank not in RV or suit not in "cdhs":
+                return None
+            out.append((RV[rank], suit))
+        return out
+
+    hs, bs = parse(hero), parse(board)
+    if hs is None or bs is None:
+        return None
+    best = max((score5(list(h) + list(b))
+                for h in combinations(hs, 2) for b in combinations(bs, 3)), key=lambda s: s[0])
+    return HAND_NAME[best[0]]
+
+
+def segment(recs):
+    """Group consecutive frames into hands: a new hand starts when the board shrinks or hero shares <2 cards."""
+    hands, cur = [], []
+    for r in recs:
+        if cur and (len(r["board"]) < len(cur[-1]["board"])
+                    or len(set(r["hero"]) & set(cur[-1]["hero"])) < 2):
+            hands.append(cur)
+            cur = []
+        cur.append(r)
+    if cur:
+        hands.append(cur)
+    return hands
+
+
+def vote(recs):
+    """Add r["hero_v"] / r["board_v"]: the majority read of each hero slot across the frames of one hand.
+
+    Measured on the 20 labelled stream frames (tools/vote_score.py): single frame 91/98 correct, voted 97/98.
+    The three guards there are load-bearing -- without them the vote scored 87/98:
+      * only frames showing the SAME hero count vote together (pre-flop shows 3 hero cards, later 5, so the
+        naive vote invented cards a pre-flop frame never displayed);
+      * hands with fewer than 3 frames get no vote (two disagreeing frames give every card support 1, which
+        deleted the whole hero list);
+      * an exact tie keeps this frame's own read instead of Counter's arbitrary pick.
+    """
+    for h in segment(recs):
+        for r in h:
+            if len(h) < 3:
+                r["hero_v"], r["board_v"] = list(r["hero"]), list(r["board"])
+                continue
+            n = len(r["hero"])
+            pool = [x for x in h if len(x["hero"]) == n] or h
+            slots = []
+            for i in range(n):
+                vals = [x["hero"][i] for x in pool if len(x["hero"]) > i]
+                if not vals:
+                    continue
+                cnt = Counter(vals)
+                top, k = cnt.most_common(1)[0]
+                if k * 2 <= len(vals):
+                    slots.append(r["hero"][i])
+                elif k >= 2 or len(pool) == 1:
+                    slots.append(top)
+            r["hero_v"] = slots
+            nb = max(len(x["board"]) for x in pool)
+            r["board_v"] = [Counter(x["board"][i] for x in pool if len(x["board"]) > i).most_common(1)[0][0]
+                            for i in range(nb)]
+    return recs
+
+
 def main():
     argv = [a for a in sys.argv[1:] if a != "--dry-run"]
     dry = "--dry-run" in sys.argv
@@ -112,20 +188,30 @@ def main():
             img.save(os.path.join(RAW, fn), quality=90)
             names.append(fn)
 
+    recs = []
+    for i in range(0, len(names), BATCH):
+        for rec in table_state(names[i:i + BATCH], "stream"):
+            rec["hand"] = rec.get("hand") or rec.get("board_hand") or None
+            recs.append(rec)
+    vote(recs)
+
     out_path = os.path.join(RUNS, "stream.jsonl")
     n_hand = 0
     with open(out_path, "w", encoding="utf-8") as fh:
-        for i in range(0, len(names), BATCH):
-            batch = names[i:i + BATCH]
-            for rec in table_state(batch, "stream"):
-                rec["hand"] = rec.get("hand") or rec.get("board_hand") or None
-                fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-                if rec.get("hand"):
-                    n_hand += 1
-                print(f"{rec['frame']}: board={','.join(rec['board']) or '-'} "
-                      f"hero={','.join(rec['hero']) or '-'} hand={rec.get('hand') or '-'} "
-                      f"backs={rec['backs']} junk={rec['junk']}")
-    print(f"-> {out_path}   ({len(names)} frames, {n_hand} with a readable hand)")
+        for rec in recs:
+            # the hand is re-derived from the voted cards, so a corrected card changes the hand too
+            if len(rec["hero_v"]) == 5 and len(rec["board_v"]) >= 3:
+                rec["hand_v"] = plo_name(rec["hero_v"], rec["board_v"])
+            else:
+                rec["hand_v"] = rec["hand"]
+            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            if rec.get("hand_v"):
+                n_hand += 1
+            mark = "" if rec["hero_v"] == rec["hero"] else "  (vote)"
+            print(f"{rec['frame']}: board={','.join(rec['board_v']) or '-'} "
+                  f"hero={','.join(rec['hero_v']) or '-'} hand={rec.get('hand_v') or '-'} "
+                  f"backs={rec['backs']} junk={rec['junk']}{mark}")
+    print(f"-> {out_path}   ({len(recs)} frames, {n_hand} with a readable hand)")
 
 
 if __name__ == "__main__":
