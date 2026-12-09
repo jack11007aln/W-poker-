@@ -89,6 +89,14 @@ ap.add_argument("--slot-veto", choices=("off", "on"), default="off",
                      "onto the card beside it (f02333: slot@431,dy8 invented 7c, conf 0.187). Measured, and "
                      "it costs more than it fixes: audit drops 83->81/86 and the 40-frame sample loses 12 of "
                      "270 reads, because those tries also recover real cards in a staggered fan. off = default")
+ap.add_argument("--card-wp", choices=("band", "patch"), default="patch",
+                help="what a corner patch's paper brightness is measured against. band (default) = the whole "
+                     "hero/board band's white point; patch = that crop's own white point. When hero WINS the "
+                     "client dims the three cards it is not using and leaves the other two bright, so the band "
+                     "white point (f01657: 232) is the bright pair's level and the dimmed three sit far below "
+                     "it -- their paper then fails the paper-fraction test and they are reported as card backs "
+                     "(4h, kh, ks lost at f01657). A per-crop reference follows the dim overlay. off = old "
+                     "behaviour, kept as default until measured.")
 ap.add_argument("--clip-gate", choices=("off", "on"), default="off",
                 help="refuse a slot read whose rank glyph touches the left or right edge of the corner crop. "
                      "A hero-fan slot is a fixed pixel column, so when the fan shifts, the window straddles two "
@@ -432,12 +440,19 @@ def read_frame(nm):
                     if qx1 - qx0 < 4 or qy1 - qy0 < 4:
                         continue
                     patch = bgr[qy0:qy1, qx0:qx1]
-                    if paper_frac(patch, wp) <= args.nn_back_white:
+                    ref = wp
+                    if args.card_wp == "patch":
+                        # A winning hand dims the three hero cards the client is not using, so this crop's
+                        # own paper is the only honest reference for it -- the band's is the bright pair's.
+                        lp = float(np.percentile(patch.min(axis=2), 95))
+                        if lp > 120.0:
+                            ref = lp
+                    if paper_frac(patch, ref) <= args.nn_back_white:
                         back, dy_used = True, dy  # faceup still wins if another shift finds a readable corner
                         continue
-                    if wp < 170.0:
+                    if ref < 170.0:
                         # the ink mask and the template bank are calibrated on white paper
-                        patch = np.clip(patch.astype(np.float32) * (235.0 / wp), 0, 255).astype(np.uint8)
+                        patch = np.clip(patch.astype(np.float32) * (235.0 / ref), 0, 255).astype(np.uint8)
                     trial = classify(patch)
                     note_patch(patch, role, f"slot@{int(sx0)},dy{dy}", trial)
                     if trial["kind"] == "faceup" and args.clip_gate == "on" and clipped_glyph(patch)[0]:

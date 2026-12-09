@@ -1,0 +1,32 @@
+[
+ {
+  "frame": "f01657s_049710.jpg",
+  "cards": 7,
+  "readable": 7,
+  "board": [
+   "10d",
+   "kd",
+   "5d"
+  ],
+  "hero": [
+   "ac",
+   "6d",
+   "kh",
+   "jd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "flush",
+  "hand_code": [
+   5,
+   [
+    13,
+    11,
+    10,
+    6,
+    5
+   ]
+  ],
+  "hand_from": 5
+ }
+]
