@@ -89,6 +89,13 @@ ap.add_argument("--slot-veto", choices=("off", "on"), default="off",
                      "onto the card beside it (f02333: slot@431,dy8 invented 7c, conf 0.187). Measured, and "
                      "it costs more than it fixes: audit drops 83->81/86 and the 40-frame sample loses 12 of "
                      "270 reads, because those tries also recover real cards in a staggered fan. off = default")
+ap.add_argument("--clip-gate", choices=("off", "on"), default="off",
+                help="refuse a slot read whose rank glyph touches the left or right edge of the corner crop. "
+                     "A hero-fan slot is a fixed pixel column, so when the fan shifts, the window straddles two "
+                     "cards and the crop holds half of one glyph plus half of the next -- that is the population "
+                     "marked junk in the labeller, and it is where the invented 3h/ah at f01488 and the 9h for a "
+                     "real kh at f00373 came from. Those crops cannot be fixed by labelling: there is no complete "
+                     "glyph in them. on = reject the crop instead of forcing a read. off = default")
 ap.add_argument("--dedupe", choices=("x", "xy"), default="x",
                 help="identity key for two reads of one card: x = rank-glyph x within 20 px (default); "
                      "xy = also require the glyph y within 20 px. xy recovers f02333's qh (a correct read at "
@@ -254,6 +261,24 @@ def paper_top(bgr, x0, x1, ya, yb, wp, frac=0.5, run=6):
     return None
 
 
+def clipped_glyph(patch, edge=1):
+    """True when this corner crop has rank ink running into its left or right border.
+
+    A slot is a fixed pixel column, but a fanned hero hand slides across columns, so a slot window can
+    straddle two cards: the crop then holds part of one rank glyph and part of the next one. The matcher
+    still returns a nearest template for that mash-up, which is where invented cards come from (f01488
+    slot@460 invented 3h and ah, f00373 slot@463 read a real kh as 9h) -- and the same crops are the ones
+    the labeller marks junk, because there is no complete glyph in them to learn from. A well-placed crop
+    has the rank glyph ~3 px inside its window, so ink touching a vertical border is the geometry tell.
+    """
+    rb = glyph.rank_bbox(glyph.components(patch)[1])
+    if rb is None:
+        return True, None
+    x, y, w, h = rb
+    pw = patch.shape[1]
+    return (x <= edge or x + w >= pw - edge), rb
+
+
 def note_patch(patch, role, where, verdict):
     """--dump-patches: keep the exact array the matcher looked at, verdict attached.
 
@@ -415,6 +440,10 @@ def read_frame(nm):
                         patch = np.clip(patch.astype(np.float32) * (235.0 / wp), 0, 255).astype(np.uint8)
                     trial = classify(patch)
                     note_patch(patch, role, f"slot@{int(sx0)},dy{dy}", trial)
+                    if trial["kind"] == "faceup" and args.clip_gate == "on" and clipped_glyph(patch)[0]:
+                        DIAG.append({"role": role, "start": int(sx0), "why": "clipped glyph",
+                                     "dy": dy, "read": trial.get("rank") and trial["rank"] + (trial.get("suit") or "?")[:1]})
+                        continue   # ink runs out of the crop: this window straddles two cards, refuse the read
                     if trial["kind"] == "faceup":
                         c, dy_used = trial, dy
                         break
