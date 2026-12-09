@@ -560,3 +560,28 @@
 {"id": "p00399", "rank": "k", "suit": "club"}
 {"id": "p00403", "rank": "10", "suit": "club"}
 {"id": "p00420", "junk": true}
+{"id": "p00728", "rank": "k", "suit": "club"}
+{"id": "p00729", "junk": true}
+{"id": "p00730", "rank": "k", "suit": "diamond"}
+{"id": "p00731", "rank": "k", "suit": "diamond"}
+{"id": "p00732", "rank": "k", "suit": "diamond"}
+{"id": "p00733", "rank": "a", "suit": "diamond"}
+{"id": "p00734", "junk": true}
+{"id": "p00180", "rank": "a", "suit": "diamond"}
+{"id": "p00608", "rank": "a", "suit": "spade"}
+{"id": "p00422", "junk": true}
+{"id": "p00428", "back": true}
+{"id": "p00437", "back": true}
+{"id": "p00442", "junk": true}
+{"id": "p00449", "rank": "k", "suit": "diamond"}
+{"id": "p00499", "junk": true}
+{"id": "p00503", "junk": true}
+{"id": "p00523", "rank": "9", "suit": "spade"}
+{"id": "p00530", "back": true}
+{"id": "p00531", "back": true}
+{"id": "p00532", "junk": true}
+{"id": "p00533", "junk": true}
+{"id": "p00548", "rank": "a", "suit": "spade"}
+{"id": "p00563", "rank": "a", "suit": "heart"}
+{"id": "p00590", "rank": "q", "suit": "spade"}
+{"id": "p00616", "junk": true}
