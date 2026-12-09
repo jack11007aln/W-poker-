@@ -1,0 +1,71 @@
+[
+ {
+  "frame": "f00373s_011190.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "8d",
+   "6s",
+   "8c"
+  ],
+  "hero": [
+   "4d",
+   "9h",
+   "7s",
+   "9d",
+   "10c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    9,
+    8,
+    6
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01657s_049710.jpg",
+  "cards": 7,
+  "readable": 5,
+  "board": [
+   "10d",
+   "kd",
+   "5d"
+  ],
+  "hero": [
+   "6c",
+   "jd"
+  ],
+  "backs": 2,
+  "junk": 0,
+  "hand": "high card",
+  "hand_code": [
+   0,
+   [
+    13,
+    11,
+    10,
+    6,
+    5
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01488s_044640.jpg",
+  "cards": 4,
+  "readable": 2,
+  "board": [],
+  "hero": [
+   "2c",
+   "3h"
+  ],
+  "backs": 2,
+  "junk": 0
+ }
+]
