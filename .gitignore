@@ -12,3 +12,6 @@ __pycache__/
 # scratch the tools drop next to their output
 *.tmp
 .launcher_port
+
+# frames state_run.py pulls from the video: reproducible from the clip, not source data
+dataset/raw/vid_t*.jpg

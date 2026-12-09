@@ -1,0 +1,4 @@
+{"frame": "vid_t00000.jpg", "cards": 0, "readable": 0, "board": [], "hero": [], "backs": 0, "junk": 0, "hand": null}
+{"frame": "vid_t00300.jpg", "cards": 10, "readable": 10, "board": ["6s", "5h", "kd", "kc", "6h"], "hero": ["9h", "3d", "10h", "7s", "jd"], "backs": 0, "junk": 0, "hand": "one pair", "hand_code": [1, [13, 11, 10, 6]], "hand_from": 5}
+{"frame": "vid_t00600.jpg", "cards": 10, "readable": 10, "board": ["qd", "10h", "8s", "4d", "5d"], "hero": ["6c", "qc", "2c", "ad", "jd"], "backs": 0, "junk": 0, "hand": "flush", "hand_code": [5, [14, 12, 11, 5, 4]], "hand_from": 5}
+{"frame": "vid_t00900.jpg", "cards": 10, "readable": 10, "board": ["7c", "4c", "jd", "2s", "6s"], "hero": ["10c", "kc", "jc", "ah", "6c"], "backs": 0, "junk": 0, "hand": "two pair", "hand_code": [2, [11, 6, 7]], "hand_from": 5}
