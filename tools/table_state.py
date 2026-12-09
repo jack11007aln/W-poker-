@@ -105,6 +105,8 @@ ap.add_argument("--card-wp", choices=("band", "patch"), default="patch",
                      "it -- their paper then fails the paper-fraction test and they are reported as card backs "
                      "(4h, kh, ks lost at f01657). A per-crop reference follows the dim overlay. off = old "
                      "behaviour, kept as default until measured.")
+ap.add_argument("--card-wp-floor", type=float, default=120.0,
+                help="with --card-wp patch: the darkest a crop's own white point may be before it is trusted as that crop's reference. Below it the crop is too dark for its own paper level to mean much, so the band reference is used instead. It decides which win-dim hero cards are still lost (f01657: 4h, ks).")
 ap.add_argument("--clip-gate", choices=("off", "on"), default="off",
                 help="refuse a slot read whose rank glyph touches the left or right edge of the corner crop. "
                      "A hero-fan slot is a fixed pixel column, so when the fan shifts, the window straddles two "
@@ -471,7 +473,7 @@ def read_frame(nm):
                         # A winning hand dims the three hero cards the client is not using, so this crop's
                         # own paper is the only honest reference for it -- the band's is the bright pair's.
                         lp = float(np.percentile(patch.min(axis=2), 95))
-                        if lp > 120.0:
+                        if lp > args.card_wp_floor:
                             ref = lp
                     if paper_frac(patch, ref) <= args.nn_back_white:
                         back, dy_used = True, dy  # faceup still wins if another shift finds a readable corner

@@ -1,0 +1,1457 @@
+[
+ {
+  "frame": "f00203s_006090.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "ac"
+  ],
+  "hero": [
+   "8d",
+   "8c",
+   "qs",
+   "4h",
+   "ad"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f00424s_012720.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "3h",
+   "10h",
+   "7s"
+  ],
+  "hero": [
+   "6d",
+   "5c",
+   "9c",
+   "8s",
+   "jc"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "high card",
+  "hand_code": [
+   0,
+   [
+    11,
+    10,
+    9,
+    7,
+    3
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01199s_035970.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "2c",
+   "js",
+   "ah",
+   "4c"
+  ],
+  "hero": [
+   "7s",
+   "2h",
+   "7h",
+   "4d",
+   "3h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    4,
+    2,
+    14
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01908s_057240.jpg",
+  "cards": 10,
+  "readable": 5,
+  "board": [
+   "9h",
+   "9c",
+   "4s",
+   "js",
+   "qc"
+  ],
+  "hero": [],
+  "backs": 5,
+  "junk": 0,
+  "board_hand": "one pair",
+  "hand_note": "hero unread"
+ },
+ {
+  "frame": "f02044s_061320.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "2c",
+   "ks",
+   "2s",
+   "ad",
+   "2h"
+  ],
+  "hero": [
+   "10s",
+   "qh",
+   "9h",
+   "7h",
+   "9s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "full house",
+  "hand_code": [
+   6,
+   [
+    2,
+    9
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02139s_064170.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "ad",
+   "7d",
+   "kc",
+   "2c"
+  ],
+  "hero": [
+   "as",
+   "8s",
+   "4c",
+   "qh",
+   "qc"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    14,
+    13,
+    12,
+    7
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02333s_069990.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "6d",
+   "9d",
+   "8h",
+   "jc"
+  ],
+  "hero": [
+   "9c",
+   "qh",
+   "2h",
+   "3h",
+   "5d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    9,
+    12,
+    11,
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02935s_088050.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "qd",
+   "7d",
+   "6s",
+   "4s",
+   "ad"
+  ],
+  "hero": [
+   "7h",
+   "8h",
+   "5h",
+   "10d",
+   "as"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f03034s_091020.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "5c",
+   "jc",
+   "9s",
+   "2h",
+   "6h"
+  ],
+  "hero": [
+   "ad",
+   "6c",
+   "7d",
+   "10c",
+   "kd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    6,
+    14,
+    11,
+    9
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f03411s_102330.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "6c",
+   "2c",
+   "js",
+   "5h",
+   "10d"
+  ],
+  "hero": [
+   "7s",
+   "jc",
+   "5d",
+   "7c",
+   "8d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    11,
+    5,
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f00120s_003600.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "10c",
+   "5d",
+   "qd",
+   "5s"
+  ],
+  "hero": [
+   "kd",
+   "js",
+   "5c",
+   "8h",
+   "7d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "three of a kind",
+  "hand_code": [
+   3,
+   [
+    5,
+    13,
+    12
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f00373s_011190.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "8d",
+   "6s",
+   "8c"
+  ],
+  "hero": [
+   "4d",
+   "kd",
+   "7s",
+   "9d",
+   "10c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    8,
+    13,
+    10,
+    6
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f00510s_015300.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "2h",
+   "2s",
+   "10s",
+   "5d",
+   "2c"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f00515s_015450.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "2h",
+   "2s",
+   "10s",
+   "5d",
+   "2c"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f00615s_018450.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "7c"
+  ],
+  "hero": [
+   "js",
+   "ad",
+   "2h",
+   "2d",
+   "kh"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f00822s_024660.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "6h"
+  ],
+  "hero": [
+   "8s",
+   "7s",
+   "ks",
+   "5d",
+   "kc"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f01030s_030900.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "3h",
+   "4h",
+   "3s"
+  ],
+  "hero": [
+   "8c",
+   "kc",
+   "5h",
+   "2c",
+   "2s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    3,
+    2,
+    4
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01271s_038130.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "ks",
+   "kh",
+   "kc"
+  ],
+  "hero": [
+   "kd",
+   "4c",
+   "ad",
+   "10d",
+   "6s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "four of a kind",
+  "hand_code": [
+   7,
+   [
+    13,
+    14
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01488s_044640.jpg",
+  "cards": 5,
+  "readable": 3,
+  "board": [],
+  "hero": [
+   "2c",
+   "ah",
+   "3h"
+  ],
+  "backs": 2,
+  "junk": 0
+ },
+ {
+  "frame": "f01501s_045030.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "2c",
+   "qs",
+   "10s",
+   "jc",
+   "3d"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f01657s_049710.jpg",
+  "cards": 7,
+  "readable": 7,
+  "board": [
+   "10d",
+   "kd",
+   "5d"
+  ],
+  "hero": [
+   "ac",
+   "6d",
+   "kh",
+   "jd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "flush",
+  "hand_code": [
+   5,
+   [
+    13,
+    11,
+    10,
+    6,
+    5
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01861s_055830.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "qs",
+   "qh",
+   "10d"
+  ],
+  "hero": [
+   "8h",
+   "7c",
+   "8c",
+   "3d",
+   "ks"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    12,
+    8,
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02028s_060840.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "2c",
+   "ks",
+   "2s",
+   "ad"
+  ],
+  "hero": [
+   "10s",
+   "qh",
+   "9h",
+   "7h",
+   "9s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    9,
+    2,
+    14
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02278s_068340.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "10c",
+   "8d",
+   "qd",
+   "9s"
+  ],
+  "hero": [
+   "8h",
+   "6d",
+   "6h",
+   "3h",
+   "7d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02533s_075990.jpg",
+  "cards": 3,
+  "readable": 3,
+  "board": [],
+  "hero": [
+   "4s",
+   "3h",
+   "9d"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f02747s_082410.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "2d",
+   "8s",
+   "jc",
+   "as"
+  ],
+  "hero": [
+   "7c",
+   "2h",
+   "9d",
+   "8h",
+   "qh"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    8,
+    2,
+    14
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02904s_087120.jpg",
+  "cards": 2,
+  "readable": 2,
+  "board": [
+   "a?",
+   "kd"
+  ],
+  "hero": [],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f02930s_087900.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "qd",
+   "7d",
+   "6s",
+   "4s",
+   "ad"
+  ],
+  "hero": [
+   "7h",
+   "8h",
+   "5h",
+   "10d",
+   "as"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f03211s_096330.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "8h"
+  ],
+  "hero": [
+   "9h",
+   "9s",
+   "as",
+   "3d",
+   "10c"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f03506s_105180.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "3s",
+   "8s",
+   "3c"
+  ],
+  "hero": [
+   "6c",
+   "qc",
+   "as",
+   "5h",
+   "9h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    3,
+    14,
+    12,
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f00123s_003690.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "10c",
+   "5d",
+   "qd",
+   "5s"
+  ],
+  "hero": [
+   "kd",
+   "js",
+   "5c",
+   "8h",
+   "7d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "three of a kind",
+  "hand_code": [
+   3,
+   [
+    5,
+    13,
+    12
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f00251s_007530.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "9h",
+   "3d",
+   "10?",
+   "7s",
+   "jd"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f00389s_011670.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "8d",
+   "6s",
+   "8c",
+   "10d",
+   "8h"
+  ],
+  "hero": [
+   "4d",
+   "kh",
+   "7s",
+   "9d",
+   "10c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f00525s_015750.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "8s",
+   "6d",
+   "kd",
+   "js"
+  ],
+  "hero": [
+   "7h",
+   "2s",
+   "10s",
+   "5d",
+   "2c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    2,
+    13,
+    11,
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f00649s_019470.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "ah",
+   "7c",
+   "8d",
+   "6h",
+   "qc"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f00770s_023100.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "qh",
+   "8c",
+   "3c",
+   "2h"
+  ],
+  "hero": [
+   "qs",
+   "8d",
+   "jh",
+   "6s",
+   "3s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    12,
+    8,
+    3
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f00863s_025890.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "9d",
+   "2d",
+   "3s"
+  ],
+  "hero": [
+   "qs",
+   "10h",
+   "kd",
+   "kc",
+   "7c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    13,
+    9,
+    3,
+    2
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01105s_033150.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "7c",
+   "4c",
+   "5h",
+   "7h"
+  ],
+  "hero": [
+   "3h",
+   "8s",
+   "qh",
+   "jc",
+   "ah"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    7,
+    14,
+    12,
+    5
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01220s_036600.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "qh",
+   "10d",
+   "10c",
+   "4s",
+   "4h"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f01358s_040740.jpg",
+  "cards": 8,
+  "readable": 7,
+  "board": [
+   "6h",
+   "ac",
+   "jd"
+  ],
+  "hero": [
+   "8c",
+   "2d",
+   "6d",
+   "5s"
+  ],
+  "backs": 1,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    6,
+    14,
+    11,
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01483s_044490.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "qs",
+   "3c",
+   "jd",
+   "8h",
+   "10d"
+  ],
+  "hero": [
+   "qd",
+   "kc",
+   "9d",
+   "4c",
+   "6s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    13
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01562s_046860.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "kd",
+   "8s",
+   "kh"
+  ],
+  "hero": [
+   "4c",
+   "ks",
+   "ac",
+   "10h",
+   "8c"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "full house",
+  "hand_code": [
+   6,
+   [
+    13,
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01653s_049590.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "4c",
+   "10d",
+   "kd",
+   "ah"
+  ],
+  "hero": [
+   "4h",
+   "6d",
+   "kh",
+   "jd",
+   "ks"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "three of a kind",
+  "hand_code": [
+   3,
+   [
+    13,
+    14,
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01745s_052350.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "js",
+   "qs",
+   "7s",
+   "9c",
+   "kd"
+  ],
+  "hero": [
+   "ah",
+   "6h",
+   "5d",
+   "8d",
+   "2s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "high card",
+  "hand_code": [
+   0,
+   [
+    14,
+    13,
+    12,
+    11,
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01865s_055950.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "qs",
+   "qh",
+   "10d",
+   "2s"
+  ],
+  "hero": [
+   "8h",
+   "7c",
+   "8c",
+   "3d",
+   "ks"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    12,
+    8,
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f01950s_058500.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "kc",
+   "10c",
+   "qc"
+  ],
+  "hero": [
+   "9c",
+   "4h",
+   "5d",
+   "2s",
+   "kd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    13,
+    12,
+    10,
+    9
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02049s_061470.jpg",
+  "cards": 2,
+  "readable": 1,
+  "board": [],
+  "hero": [
+   "9d"
+  ],
+  "backs": 1,
+  "junk": 0
+ },
+ {
+  "frame": "f02184s_065520.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "9h",
+   "8h",
+   "qd",
+   "7d",
+   "8s"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f02317s_069510.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "8h"
+  ],
+  "hero": [
+   "9c",
+   "qh",
+   "2h",
+   "3h",
+   "5d"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f02483s_074490.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "qd",
+   "kc",
+   "6c",
+   "5s",
+   "10s"
+  ],
+  "hero": [
+   "3s",
+   "kd",
+   "7h",
+   "ks",
+   "6h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "three of a kind",
+  "hand_code": [
+   3,
+   [
+    13,
+    12,
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02594s_077820.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "as",
+   "8h",
+   "3c",
+   "ks",
+   "3s"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f02685s_080550.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "4s",
+   "ah",
+   "5h"
+  ],
+  "hero": [
+   "3d",
+   "8h",
+   "9d",
+   "5s",
+   "10h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    5,
+    14,
+    10,
+    4
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02804s_084120.jpg",
+  "cards": 10,
+  "readable": 9,
+  "board": [
+   "10d",
+   "6h",
+   "qh",
+   "jh"
+  ],
+  "hero": [
+   "jc",
+   "9h",
+   "4d",
+   "5s",
+   "ac"
+  ],
+  "backs": 1,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    11,
+    14,
+    12,
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f02903s_087090.jpg",
+  "cards": 2,
+  "readable": 2,
+  "board": [
+   "a?",
+   "kd"
+  ],
+  "hero": [],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f03007s_090210.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "5c",
+   "jc",
+   "9s"
+  ],
+  "hero": [
+   "ad",
+   "6c",
+   "7d",
+   "10c",
+   "kd"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "high card",
+  "hand_code": [
+   0,
+   [
+    14,
+    13,
+    11,
+    9,
+    5
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f03183s_095490.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "9s",
+   "2d",
+   "5h",
+   "kc"
+  ],
+  "hero": [
+   "3h",
+   "7c",
+   "10h",
+   "10d",
+   "6s"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    10,
+    13,
+    9,
+    5
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "f03357s_100710.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "7s",
+   "jc",
+   "5d",
+   "7c",
+   "8d"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f03498s_104940.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "6c",
+   "qc",
+   "as",
+   "5h",
+   "9h"
+  ],
+  "backs": 0,
+  "junk": 0
+ },
+ {
+  "frame": "f03604s_108120.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "4h",
+   "8c",
+   "5c"
+  ],
+  "hero": [
+   "ad",
+   "7c",
+   "jc",
+   "10d",
+   "4h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    4,
+    14,
+    8,
+    5
+   ]
+  ],
+  "hand_from": 5
+ }
+]
