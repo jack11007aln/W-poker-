@@ -1,0 +1,38 @@
+[
+ {
+  "frame": "vid_t03601.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "4h",
+   "8c",
+   "5c"
+  ],
+  "hero": [
+   "ad",
+   "7c",
+   "jc",
+   "10d",
+   "4d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "720K",
+   "amount": 720000,
+   "glyphs": 4,
+   "conf": 0.766
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    4,
+    14,
+    8,
+    5
+   ]
+  ],
+  "hand_from": 5
+ }
+]

@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="3"><title>Live table</title>
+<style>
+ body{margin:0;background:#0e1319;color:#e8edf2;font:15px/1.5 system-ui,sans-serif}
+ header{padding:16px 24px;background:#141c26;border-bottom:1px solid #253040;
+        display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+ h1{margin:0;font-size:18px} .ts{color:#8b9bb0;font-size:13px}
+ .zone{display:grid;grid-template-columns:1fr;gap:14px;max-width:980px;padding:18px 24px}
+ .panel{background:#161e28;border:1px solid #253040;border-radius:10px;padding:14px 16px}
+ .panel h2{margin:0 0 10px;font-size:13px;color:#8b9bb0;text-transform:uppercase;letter-spacing:.06em}
+ .card{display:inline-block;min-width:38px;padding:7px 8px;margin:0 5px 5px 0;background:#f7f9fb;
+       border-radius:6px;font-size:17px;text-align:center}
+ .card.empty{background:#222c38;color:#7c8a9c}
+ .card.bad{background:#3a2b2b;color:#e2a9a0;border:1px solid #6b3a34;font-size:14px}
+ .big{font-size:30px;font-weight:700} .raw{color:#8b9bb0;font-weight:400;font-size:14px}
+ .rankpill{display:inline-block;background:#1e3a52;color:#8fd0ff;padding:4px 12px;border-radius:20px;font-size:14px}
+ table{width:100%;border-collapse:collapse;font-size:14px}
+ th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #202b38}
+ .bad{color:#c98b7f} .none{color:#7c8a9c;font-style:italic}
+ .warn{background:#2a2118;border:1px solid #4a3a22;color:#d9b98c;padding:12px 16px;
+       border-radius:10px;max-width:932px;margin:0 24px 26px;font-size:13px}
+</style></head><body>
+<header><h1>Live PPPoker table</h1><span class="ts">read 08:35:37 · one-shot grab · capture every 2s</span></header>
+<div class="zone">
+ <div class="panel"><h2>Board</h2>
+   <div><span class='none'>no board cards</span></div></div>
+ <div class="panel"><h2>Hero</h2>
+   <div><span class='none'>no hero cards</span></div>
+   <div style="margin-top:8px"><span class="rankpill">not rated</span>
+   <span class="ts">0 card slots · 0 readable</span></div></div>
+ <div class="panel"><h2>Pot</h2>
+   <div class="big">—
+   </div>
+   <div class='none'>no pot line on screen (some hands show no pot)</div></div>
+ <div class="panel"><h2>Seats</h2><table><tr><th>Seat</th><th>Stack</th><th>Bet this street</th></tr>
+   <tr><td>Top left</td><td class='bad'>stack reader not fitted yet</td><td>—</td></tr><tr><td>Top right</td><td class='bad'>stack reader not fitted yet</td><td>—</td></tr><tr><td>Mid left</td><td class='bad'>stack reader not fitted yet</td><td>—</td></tr><tr><td>Mid right</td><td class='bad'>stack reader not fitted yet</td><td>—</td></tr><tr><td>Hero</td><td class='bad'>stack reader not fitted yet</td><td>—</td></tr></table></div>
+</div>
+<div class="warn"><b>Read reliability:</b> board and hero slot x-positions in
+<code>config/slots.json</code> are still offset from where the client draws cards, so some
+slots land between cards and decode wrong or unreadable. Stacks are blank because no glyph
+bank exists for the yellow outlined seat numerals yet. Blanks mean “not read”, never “zero”.</div>
+</body></html>

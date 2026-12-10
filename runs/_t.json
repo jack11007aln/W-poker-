@@ -1,0 +1,695 @@
+[
+ {
+  "frame": "vid_t03301.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "9c",
+   "ad",
+   "6c",
+   "ks",
+   "ac"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "120K",
+   "amount": 120000,
+   "glyphs": 4,
+   "conf": 0.684
+  }
+ },
+ {
+  "frame": "vid_t03311.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "4s",
+   "qc",
+   "kd"
+  ],
+  "hero": [
+   "9c",
+   "ad",
+   "6c",
+   "ks",
+   "ac"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "410K",
+   "amount": 410000,
+   "glyphs": 4,
+   "conf": 0.707
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    14,
+    13,
+    12,
+    4
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03331.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "4s",
+   "qc",
+   "kd",
+   "jd"
+  ],
+  "hero": [
+   "9c",
+   "ad",
+   "6c",
+   "ks",
+   "ac"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "1.MM",
+   "amount": null,
+   "glyphs": 4,
+   "conf": 0.582
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    14,
+    13,
+    12,
+    11
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03341.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "qc",
+   "kd",
+   "jd"
+  ],
+  "hero": [
+   "9c",
+   "ad",
+   "6c",
+   "kc",
+   "ac"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "493",
+   "amount": 493,
+   "glyphs": 3,
+   "conf": 0.0
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    14,
+    13,
+    12,
+    11
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03351.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "7s",
+   "jc",
+   "5d",
+   "7c",
+   "8d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "40,000",
+   "amount": 40000,
+   "glyphs": 6,
+   "conf": 0.649
+  }
+ },
+ {
+  "frame": "vid_t03361.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "7s",
+   "jc",
+   "5d",
+   "7c",
+   "8d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "50,000",
+   "amount": 50000,
+   "glyphs": 6,
+   "conf": 0.578
+  }
+ },
+ {
+  "frame": "vid_t03391.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "7s",
+   "jc",
+   "5d",
+   "7c",
+   "8d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "180K",
+   "amount": 180000,
+   "glyphs": 4,
+   "conf": 0.712
+  }
+ },
+ {
+  "frame": "vid_t03401.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "6c",
+   "2c",
+   "js"
+  ],
+  "hero": [
+   "7s",
+   "jc",
+   "5d",
+   "7c",
+   "8d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "450K",
+   "amount": 450000,
+   "glyphs": 4,
+   "conf": 0.586
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    11,
+    8,
+    6,
+    2
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03411.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "6c",
+   "2c",
+   "js",
+   "5h",
+   "10d"
+  ],
+  "hero": [
+   "7s",
+   "jc",
+   "5d",
+   "7c",
+   "8d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "450K",
+   "amount": 450000,
+   "glyphs": 4,
+   "conf": 0.62
+  },
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    11,
+    5,
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03421.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "js",
+   "5h",
+   "10d"
+  ],
+  "hero": [
+   "7s",
+   "jc",
+   "5d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    11,
+    5,
+    10
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03431.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "5d",
+   "kd",
+   "9d",
+   "8d",
+   "ac"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "50,000",
+   "amount": 50000,
+   "glyphs": 6,
+   "conf": 0.625
+  }
+ },
+ {
+  "frame": "vid_t03451.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "6s"
+  ],
+  "hero": [
+   "5d",
+   "kd",
+   "9d",
+   "8d",
+   "ac"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "450K",
+   "amount": 450000,
+   "glyphs": 4,
+   "conf": 0.62
+  }
+ },
+ {
+  "frame": "vid_t03461.jpg",
+  "cards": 9,
+  "readable": 9,
+  "board": [
+   "6h",
+   "2d",
+   "6s",
+   "7s"
+  ],
+  "hero": [
+   "5d",
+   "kd",
+   "9d",
+   "kh",
+   "ac"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "810K",
+   "amount": 810000,
+   "glyphs": 4,
+   "conf": 0.646
+  },
+  "hand": "two pair",
+  "hand_code": [
+   2,
+   [
+    13,
+    6,
+    7
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03471.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "6h",
+   "2d",
+   "6s",
+   "7s",
+   "4s"
+  ],
+  "hero": [
+   "5d",
+   "kd",
+   "9d",
+   "8d",
+   "ac"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "4,11M",
+   "amount": 411000000,
+   "glyphs": 5,
+   "conf": 0.732
+  },
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03481.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "6c",
+   "qc",
+   "as",
+   "5h",
+   "9h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "40,000",
+   "amount": 40000,
+   "glyphs": 6,
+   "conf": 0.668
+  }
+ },
+ {
+  "frame": "vid_t03491.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "6c",
+   "qc",
+   "as",
+   "5h",
+   "9h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "40,000",
+   "amount": 40000,
+   "glyphs": 6,
+   "conf": 0.685
+  }
+ },
+ {
+  "frame": "vid_t03501.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "3s",
+   "8s",
+   "3c"
+  ],
+  "hero": [
+   "6c",
+   "qc",
+   "as",
+   "5h",
+   "9h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "410K",
+   "amount": 410000,
+   "glyphs": 4,
+   "conf": 0.708
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    3,
+    14,
+    12,
+    8
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03521.jpg",
+  "cards": 9,
+  "readable": 8,
+  "board": [
+   "3s",
+   "8s",
+   "3c",
+   "5d",
+   "qs"
+  ],
+  "hero": [
+   "6c",
+   "ah",
+   "3s"
+  ],
+  "backs": 1,
+  "junk": 0,
+  "pot": {
+   "text": "1.23M",
+   "amount": 1230000,
+   "glyphs": 5,
+   "conf": 0.663
+  },
+  "hand": "three of a kind",
+  "hand_code": [
+   3,
+   [
+    3,
+    14,
+    12
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03531.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "3s",
+   "8s",
+   "qs"
+  ],
+  "hero": [
+   "ac",
+   "6c",
+   "qc",
+   "5?",
+   "9h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "87",
+   "amount": 87,
+   "glyphs": 2,
+   "conf": 0.106
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    12,
+    14,
+    8,
+    3
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03541.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "6d",
+   "4c",
+   "10s",
+   "6s",
+   "2h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "78,000",
+   "amount": 78000,
+   "glyphs": 6,
+   "conf": 0.603
+  }
+ },
+ {
+  "frame": "vid_t03551.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "3h",
+   "8c",
+   "ah"
+  ],
+  "hero": [
+   "6d",
+   "4c",
+   "10s",
+   "6s",
+   "2h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "352K",
+   "amount": 352000,
+   "glyphs": 4,
+   "conf": 0.554
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    6,
+    14,
+    8,
+    3
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03571.jpg",
+  "cards": 10,
+  "readable": 10,
+  "board": [
+   "3h",
+   "8c",
+   "ah",
+   "8h",
+   "5c"
+  ],
+  "hero": [
+   "6d",
+   "4c",
+   "10s",
+   "6s",
+   "2h"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "2.88M",
+   "amount": 2880000,
+   "glyphs": 5,
+   "conf": 0.66
+  },
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    5
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t03581.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "ad",
+   "6d",
+   "7c",
+   "jc",
+   "10d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "58,000",
+   "amount": 58000,
+   "glyphs": 6,
+   "conf": 0.696
+  }
+ },
+ {
+  "frame": "vid_t03591.jpg",
+  "cards": 6,
+  "readable": 6,
+  "board": [
+   "5c"
+  ],
+  "hero": [
+   "ad",
+   "6d",
+   "7c",
+   "jc",
+   "10d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "4K",
+   "amount": 4000,
+   "glyphs": 2,
+   "conf": 0.311
+  }
+ }
+]

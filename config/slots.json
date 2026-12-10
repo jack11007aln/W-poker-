@@ -1,5 +1,5 @@
 {
-  "_comment": "Fixed table layout, in pixels of the cropped frames under dataset/raw (744x1130). Measured by bright-card segmentation across 30 frames: board slots sit at x=156/247/338/429/520 with 91 px pitch, the hero fan at x=428/460/492/524/556 with 32 px pitch (each card shows a ~32 px sliver of its left edge, which is why the corner index pip stays readable under the overlap).",
+  "_comment": "Fixed table layout, in pixels of the cropped frames under dataset/raw (744x1130). Board slots sit at x=156/247/338/429/520 with 91 px pitch — NOT re-tuned, the hero fan alone was re-measured. Hero fan over all 306 clip frames: left edge x=428 in 237 frames (432 in 45), pitch 32 (each card shows a ~32 px sliver of its left edge, which is why the corner index pip stays readable under the overlap), fan right edge x=630; card TOP row 983 in 291/306 frames, card BOTTOM row 1094 in 265/306 but paper reaching the frame edge in 25 more, so the fan staggers below the modal card. Band A/B on the 40 labelled stream frames (198 hero cards, temporal vote): y=983-1107 -> 188 correct / 8 invented / 10 missed; trimmed to the measured card bottom 983-1094 -> 182 / 8 / 16 (fewer per-frame inventions, 15->9, but the corner crop scales with the band, so it lost real cards); extended to the frame edge 983-1129 -> 114 / 62 / 84 (the crop then swallows the big centre pip; audit set 465/704 vs 667/704). 1107 stays: it is the geometry the labelled glyph crops were cut at.",
   "board": {
     "y": [427, 549],
     "x": [[156, 228], [247, 319], [338, 410], [429, 501], [520, 592]],
@@ -13,5 +13,12 @@
     "card_w": 75,
     "pitch": 32,
     "max_cards": 5
+  },
+  "pot": {
+    "y": [391, 410],
+    "x": [[326, 470]],
+    "text_w": 144,
+    "max_lines": 1,
+    "_measured": "vid_t03601.jpg: the centre text line below the chip-icon street total (y=350-373, x=316-417) reads 'Pot: 720K' at y=393-408, x=332-426 -- 'Pot:' label x=328-375, value x=377-426. The old slot y=768-782 x=22-735 is NOT the pot, it is the player name bar (a Cyrillic nickname, country flags, 'ppoker.net', 'pp140041210'), which is why the digit pass only ever reported 3 junk glyphs."
   }
 }

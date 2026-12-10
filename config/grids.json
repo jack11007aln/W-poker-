@@ -1,0 +1,249 @@
+{
+ "_comment": "Semantic grids for the PPPoker table, in pixels of the canonical 744x1130 crop (dataset/raw frames and config/window.json both use this). tools/grids_check.py scales each photo to this size before drawing, so grids stay aligned across captures of slightly different dimensions (the three reference photos came in at 746x1139, 744x1130 and 751x1136). Seats are fixed positions; who sits in them changes between hands, so a grid names the SEAT, never the player.",
+ "_seats": "Four villain seats plus hero. Each seat has an identity block (avatar + nickname + flags), a stack line, an action badge (Fold/Call/Check/Pot/D), and a bet chip shown out on the table while that street is live. The bet chip position differs per seat because it is drawn along the line from seat to pot centre.",
+ "seat_tl": {
+  "x0": 18,
+  "y0": 262,
+  "x1": 122,
+  "y1": 392
+ },
+ "seat_tl_stack": {
+  "x0": 35,
+  "y0": 395,
+  "x1": 129,
+  "y1": 425,
+  "_remeasured": "2026-12-10 tools/fit_stack_grids.py: union of yellow-ink spans within 60 px across 6 registered images, +4 px margin. Replaces a box that was measured +5..+10 px off its numerals and, for seat_tl_stack, cut the trailing 'K' off the number."
+ },
+ "seat_tl_badge": {
+  "x0": 18,
+  "y0": 262,
+  "x1": 122,
+  "y1": 300
+ },
+ "seat_tl_bet": {
+  "x0": 286,
+  "y0": 322,
+  "x1": 384,
+  "y1": 374,
+  "_measured": "p2_preflop.jpg: chip icon + '10,000' value sits at x=288-382, y=322-372"
+ },
+ "seat_tr": {
+  "x0": 588,
+  "y0": 262,
+  "x1": 722,
+  "y1": 392
+ },
+ "seat_tr_stack": {
+  "x0": 631,
+  "y0": 396,
+  "x1": 713,
+  "y1": 425,
+  "_remeasured": "2026-12-10 tools/fit_stack_grids.py: union of yellow-ink spans within 60 px across 6 registered images, +4 px margin. Replaces a box that was measured +5..+10 px off its numerals and, for seat_tl_stack, cut the trailing 'K' off the number."
+ },
+ "seat_tr_badge": {
+  "x0": 588,
+  "y0": 262,
+  "x1": 722,
+  "y1": 300
+ },
+ "seat_tr_bet": {
+  "x0": 438,
+  "y0": 352,
+  "x1": 534,
+  "y1": 404,
+  "_measured": "p2_preflop.jpg: chip + '20,000' at x=440-532, y=352-402 (old box y=384-428 sat ~30px too low)"
+ },
+ "seat_ml": {
+  "x0": 12,
+  "y0": 652,
+  "x1": 128,
+  "y1": 792
+ },
+ "seat_ml_stack": {
+  "x0": 46,
+  "y0": 787,
+  "x1": 120,
+  "y1": 820,
+  "_remeasured": "2026-12-10 tools/fit_stack_grids.py: union of yellow-ink spans within 60 px across 6 registered images, +4 px margin. Replaces a box that was measured +5..+10 px off its numerals and, for seat_tl_stack, cut the trailing 'K' off the number."
+ },
+ "seat_ml_badge": {
+  "x0": 12,
+  "y0": 652,
+  "x1": 128,
+  "y1": 690
+ },
+ "seat_ml_bet": {
+  "x0": 170,
+  "y0": 772,
+  "x1": 268,
+  "y1": 822,
+  "_measured": "p2_preflop.jpg: chip + '20,000' at x=170-268, y=772-822"
+ },
+ "seat_mr": {
+  "x0": 588,
+  "y0": 652,
+  "x1": 722,
+  "y1": 792
+ },
+ "seat_mr_stack": {
+  "x0": 625,
+  "y0": 788,
+  "x1": 721,
+  "y1": 823,
+  "_remeasured": "2026-12-10 tools/fit_stack_grids.py: union of yellow-ink spans within 60 px across 6 registered images, +4 px margin. Replaces a box that was measured +5..+10 px off its numerals and, for seat_tl_stack, cut the trailing 'K' off the number."
+ },
+ "seat_mr_badge": {
+  "x0": 588,
+  "y0": 652,
+  "x1": 722,
+  "y1": 690
+ },
+ "seat_mr_bet": {
+  "x0": 440,
+  "y0": 772,
+  "x1": 538,
+  "y1": 822,
+  "_measured": "p2_preflop.jpg: chip + '110K' at x=440-538, y=772-822"
+ },
+ "pot": {
+  "x0": 340,
+  "y0": 350,
+  "x1": 455,
+  "y1": 382,
+  "_measured": "p2_preflop.jpg: the centre pot line reads 'Pot: 270K' at x=345-450, y=352-378. The old box (288,394,392,424) sat low and left of it. Note this is the street-total pot line; the same text appears at y=393-408 in dataset/raw/vid_t03601.jpg, i.e. the line moves with the amount of text above it, so the reader must search a band, not one fixed row.",
+  "_band_y": [
+   345,
+   415
+  ]
+ },
+ "blinds": {
+  "x0": 230,
+  "y0": 584,
+  "x1": 512,
+  "y1": 614,
+  "_measured": "p1/p2/p3 all agree: 'Blinds: 10K/20K  Ante: 2,000' lands exactly in this box"
+ },
+ "hero": {
+  "x0": 258,
+  "y0": 968,
+  "x1": 382,
+  "y1": 1092
+ },
+ "hero_cards": {
+  "x0": 492,
+  "y0": 975,
+  "x1": 668,
+  "y1": 1090,
+  "_measured": "p2_preflop.jpg: hero fan '7S JS 5C 8D ...' spans x=495-665, y=975-1090 (old box started 17px too far left)"
+ },
+ "hero_bet": {
+  "x0": 308,
+  "y0": 892,
+  "x1": 405,
+  "y1": 940,
+  "_measured": "p2_preflop.jpg: chip + '110K' at x=308-405, y=892-940"
+ },
+ "hero_badge": {
+  "x0": 258,
+  "y0": 968,
+  "x1": 382,
+  "y1": 1000
+ },
+ "hero_stack": {
+  "x0": 332,
+  "y0": 1107,
+  "x1": 426,
+  "y1": 1149,
+  "_measured": "Re-measured 2026-12-10 from the three full-desktop captures in dataset/full, registered onto the extended 744x1240 canvas (calibrate.CANON_EXT_H). Yellow-ink spans: 352,1120,406,1138 / 346,1127,412,1145 / 336,1119,422,1137; the box is the union with 3 px margin. Verified by eye on runs/full_audit/hero_Screenshot 2026-12-10 091351.png: the digits read 929,878.",
+  "_note": "The old box (325,1098,420,1130) sat on the hero NICKNAME, not the stack: that line reads 'pp140...' in the same crop, which is exactly what the reader returned ('140', raw 'op140.') with conf 1.00. The previous box was also inside the 1130-row reference photos, which slice the digits off, so hero_stack measured 0/3 on the labelled harness - a missing-pixels failure, not an OCR failure.",
+  "_clipped_in_reference": true,
+  "_remeasured": "2026-12-10 tools/fit_stack_grids.py: union of yellow-ink spans within 60 px across 6 registered images, +4 px margin. Replaces a box that was measured +5..+10 px off its numerals and, for seat_tl_stack, cut the trailing 'K' off the number."
+ },
+ "_timer": "No timer grid, by decision. The large squares on the table are the per-action countdown, and the allowance is fixed (~15s), so remaining time is derived from the frame timestamp instead of read off the screen. This also sidesteps the position problem: the digits sat at x=100-160 in one reference photo and x=200-250 in another.",
+ "showdown_win1_cards": {
+  "x0": 18,
+  "y0": 255,
+  "x1": 168,
+  "y1": 352,
+  "_measured": "p1_showdown.jpg: the winner's revealed row 'KS 5D AS JS AD' spans x=18-165, y=255-350. Five cards, so the box is wide; the old box stopped at x=125 and cut off JS AD."
+ },
+ "showdown_win2_cards": {
+  "x0": 0,
+  "y0": 0,
+  "x1": 0,
+  "y1": 0,
+  "_unverified": "No second winner's card row is visible in p1_showdown.jpg (only one showdown row is drawn there), so this grid has not been measured yet. It must be fitted from a screenshot that actually shows two winners side by side. Until then it is an empty box and must never be read -- an unrevealed opponent hand is never invented."
+ },
+ "showdown_hand1_label": {
+  "x0": 20,
+  "y0": 422,
+  "x1": 118,
+  "y1": 458,
+  "_measured": "p1_showdown.jpg: the hand-name label 'Full house' sits directly below that seat's stack line (stack y=385-414), at y=425-455. A label under a seat is how PPPoker names that seat's hand at showdown."
+ },
+ "showdown_hand2_label": {
+  "x0": 612,
+  "y0": 822,
+  "x1": 712,
+  "y1": 856,
+  "_measured": "p1_showdown.jpg: 'Straight' label under the seat_mr stack line (y=782-814), i.e. at y=825-855. Labels follow their seat, so each seat needs one."
+ },
+ "showdown_hand3_label": {
+  "x0": 28,
+  "y0": 822,
+  "x1": 118,
+  "y1": 856
+ },
+ "showdown_hand4_label": {
+  "x0": 612,
+  "y0": 438,
+  "x1": 712,
+  "y1": 472
+ },
+ "showdown_hand_tl_label": {
+  "x0": 24,
+  "y0": 422,
+  "x1": 112,
+  "y1": 456
+ },
+ "showdown_profit": {
+  "x0": 18,
+  "y0": 208,
+  "x1": 130,
+  "y1": 252,
+  "_measured": "p1_showdown.jpg: '+1.19M' winnings badge at x=20-115, y=215-250 -- this marks a WINNER, and its absence at a seat that reached showdown marks a loser"
+ },
+ "showdown_profit_mr": {
+  "x0": 612,
+  "y0": 208,
+  "x1": 722,
+  "y1": 252
+ },
+ "showdown_profit_ml": {
+  "x0": 12,
+  "y0": 598,
+  "x1": 128,
+  "y1": 642
+ },
+ "showdown_profit_hero": {
+  "x0": 258,
+  "y0": 914,
+  "x1": 382,
+  "y1": 958
+ },
+ "showdown_dealer": {
+  "x0": 145,
+  "y0": 325,
+  "x1": 186,
+  "y1": 367,
+  "_measured": "p2_preflop.jpg: white 'D' button at x=155-190, y=325-360 beside seat_tl. p1_showdown.jpg: the SAME button is at x=575-610, y=268-302 beside seat_tr, so this box does NOT stay put -- it belongs to whichever seat is dealing. Read it by scanning each seat's button slot for the D glyph, not from this fixed box.",
+  "_also_seen_at": {
+   "seat_tr": [
+    575,
+    268,
+    610,
+    302
+   ]
+  }
+ }
+}

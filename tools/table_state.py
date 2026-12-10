@@ -15,23 +15,36 @@ import sys
 
 import cv2
 import numpy as np
-import torch
-import torchvision
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hand_eval as he  # noqa: E402
 import card_nn as cn  # noqa: E402
 import glyph  # noqa: E402
-import rcnn  # noqa: E402
-import train_cards as tc  # noqa: E402
+import pot_ocr  # noqa: E402
+import card_geom as cg  # noqa: E402
 
-BASE = rcnn.BASE
+# BASE is rcnn.BASE (the poker root, two levels up from tools/), repeated here on purpose:
+# rcnn and train_cards import torch at module scope, and the slots.json + nn path uses
+# neither. Importing them at the top costs ~3.2s of process startup per call, which is
+# almost the whole 4.6s a single-frame table_state run takes (the frame itself is ~0.07s).
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(BASE, "dataset", "raw")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("images", nargs="*", help="frames to read (default: sample from dataset/raw)")
 ap.add_argument("--n", type=int, default=6, help="how many frames to sample when none are given")
+ap.add_argument("--watch", metavar="MP4",
+                help="follow a growing screen recording instead of reading image files: one warm "
+                     "process decodes a frame every --watch-interval seconds and prints/streams it")
+ap.add_argument("--watch-from", type=float, default=None, metavar="SEC",
+                help="start watching at this offset in the recording (default: 0)")
+ap.add_argument("--watch-interval", type=float, default=1.0, metavar="SEC",
+                help="seconds of recording to advance per read (default: 1.0)")
+ap.add_argument("--watch-frames", type=int, default=0,
+                help="stop after this many reads (0 = run until the recording stops growing)")
+ap.add_argument("--watch-out", metavar="JSONL",
+                help="append each live read to this jsonl (default: runs/table_state/live.jsonl)")
 ap.add_argument("--thresh", type=float, default=0.5, help="stage-1 score threshold")
 ap.add_argument("--cards-thresh", type=float, default=0.3, help="cnn: stage-2 score threshold")
 ap.add_argument("--cards-method", choices=["nn", "cnn"], default="nn",
@@ -97,6 +110,10 @@ ap.add_argument("--x-shift", default="0",
                      "read 9h then kd at f00373/f00123/f02483, three unrelated frames). With more than one "
                      "offset the slot keeps the candidate whose rank glyph is most completely inside its crop "
                      "instead of the first one that returned a rank.")
+ap.add_argument("--pot-bank", nargs="?", const=None, default=False,
+                help="read the 'Pot: <value>' line with this glyph bank (config/pot_glyphs.json when the "
+                     "flag is given with no path). Omit the flag entirely to skip pot reading: the bank is "
+                     "fitted from frames whose amount was read by eye, so an unlabelled table has none.")
 ap.add_argument("--card-wp", choices=("band", "patch"), default="patch",
                 help="what a corner patch's paper brightness is measured against. band (default) = the whole "
                      "hero/board band's white point; patch = that crop's own white point. When hero WINS the "
@@ -126,6 +143,10 @@ ap.add_argument("--nn-anchor-tol", type=float, default=20.0,
 ap.add_argument("--cards-weights", default=os.path.join(BASE, "runs", "cards", "best.pt"))
 ap.add_argument("--slots", default=os.path.join(BASE, "config", "slots.json"),
                 help="fixed-layout slot file; pass --slots '' to fall back to detector boxes")
+ap.add_argument("--suit-colour", choices=["on", "off"], default="on",
+                help="take the suit from pip INK COLOUR — this client paints hearts red, diamonds blue, clubs "
+                     "green, spades black — and fall back to the glyph template where colour is ambiguous. Colour "
+                     "ignores crop scale, so it survives the geometry drift that collapses the template to hearts")
 ap.add_argument("--board", nargs=2, type=float, default=[0.38, 0.50],
                 help="cy band that counts as community cards (measured: board cards sit at cy=0.43)")
 ap.add_argument("--hero", nargs=2, type=float, default=[0.76, 1.0], help="cy band that counts as the hero hand")
@@ -137,7 +158,7 @@ ap.add_argument("--dump-patches", default="",
                 help="write every corner patch fed to the matcher into this folder, with a _meta.jsonl "
                      "sidecar, so tools/add_patches.py can turn the ones the matcher got wrong into "
                      "label-ready crops")
-args = ap.parse_args()
+args = ap.parse_args(sys.argv[1:] if __name__ == "__main__" else [])
 
 if args.cards_method == "cnn" and not os.path.isfile(args.cards_weights):
     sys.exit(f"no stage-2 weights at {args.cards_weights} — run tools/train_cards.py first")
@@ -153,9 +174,17 @@ SLOTS = None
 if args.slots and os.path.isfile(args.slots):
     with open(args.slots, encoding="utf-8") as fh:
         SLOTS = {k: v for k, v in json.load(fh).items() if not k.startswith("_")}
+POT_BANK = None if args.pot_bank is False else pot_ocr.load_bank(args.pot_bank or None)
 
 stage1 = device = None
 if not SLOTS or args.cards_method == "cnn":
+    # rcnn/train_cards import torch at module scope. They are imported here rather than
+    # at the top because the slots.json + nn path uses none of it, and that import costs
+    # ~3.2s of process startup — almost the whole 4.6s a single-frame run takes (the
+    # frame itself is ~0.07s).
+    import torch                      # used by read_frame's stage-1 preprocessor below
+    import torchvision                # used by the stage-2 transforms below
+    import rcnn
     stage1, device = rcnn.load()
 if args.cards_method == "nn":
     cardnn = cn.GlyphNN(k=3, consensus=args.nn_consensus, radius=args.nn_radius, weight=args.nn_weight,
@@ -163,6 +192,7 @@ if args.cards_method == "nn":
     if not cardnn.rows:
         sys.exit("no labelled corners in dataset/cards/labels.jsonl — run tools/label_cards.py first")
 else:
+    import train_cards as tc
     ck = torch.load(args.cards_weights, map_location="cpu", weights_only=False)
     body, proj, h_rank, h_suit, h_kind = tc.build(ck.get("arch", "tiny"), ck.get("size", 64))
     stage2 = torch.nn.ModuleDict({"body": body, "proj": proj, "rank": h_rank, "suit": h_suit, "kind": h_kind}).to(device)
@@ -326,6 +356,45 @@ def note_patch(patch, role, where, verdict):
                         "conf": verdict.get("rank_conf"), "patch": patch.copy()})
 
 
+SUIT_BGR = {"h": (50, 56, 232), "d": (213, 110, 56), "c": (45, 142, 77), "s": (16, 24, 26)}
+# measured by clustering the index-pip ink of the labelled frames (tools/_suit_colour4.py): the client does
+# NOT use the usual red/black suits, it gives every suit its own colour, which makes the suit a colour lookup.
+
+
+def colour_suit(bgr, box):
+    """Suit from pip ink colour inside a card box. Returns a suit letter, or None when the sample is thin.
+
+    h/d/c are decided from saturated ink only (red / blue / green). Spades are the black-ink case, so they are
+    inferred from the ABSENCE of saturated ink on a card that does have dark ink — otherwise JPEG halos around
+    coloured pips, which are also dark, would be read as spades.
+    """
+    H, W = bgr.shape[:2]
+    x0, y0, x1, y1 = (int(round(v)) for v in box)
+    cw, ch = x1 - x0, y1 - y0
+    if cw < 8 or ch < 8:
+        return None
+    qx0, qy0, qx1, qy1 = cg.corner_of(x0, cw, y0, y1)
+    qx0, qy0 = max(0, int(qx0)), max(0, int(qy0))
+    qx1, qy1 = min(W, int(qx1)), min(H, int(qy1))
+    if qx1 - qx0 < 4 or qy1 - qy0 < 4:
+        return None
+    p = bgr[qy0:qy1, qx0:qx1].reshape(-1, 3).astype(np.int16)
+    white = int(((p.min(axis=1) > 175) & (p.max(axis=1) - p.min(axis=1) <= 45)).sum())
+    if white < 25:
+        return None                                   # no paper here: this is felt or a card back
+    # Only STRONGLY saturated pixels vote. The pale halo JPEG paints around a pip is still "saturated"
+    # at a floor of 45, and being close to grey it sits nearest the mid-blue centroid, which made every
+    # heart and club read as a diamond. A floor of 90 keeps real ink and drops the halos.
+    strong = p[(p.max(axis=1) - p.min(axis=1)) > 90]
+    if len(strong) >= 6:
+        m = np.median(strong, axis=0)
+        dist = [float(((m - np.array(SUIT_BGR[k], np.float32)) ** 2).sum()) for k in "hdc"]
+        if min(dist) < 3.0 * 60.0 ** 2:               # ink must actually look like one of the three hues
+            return "hdc"[int(np.argmin(dist))]
+    dark = int((p.max(axis=1) < 110).sum())
+    return "s" if dark >= max(10, 0.05 * white) else None
+
+
 def pip_reads(bgr, role, y0, y1, card_w, card_h, wp=250.0):
     """Find rank glyphs inside a band and read each one where it actually is.
 
@@ -382,8 +451,9 @@ def pip_reads(bgr, role, y0, y1, card_w, card_h, wp=250.0):
     return out
 
 
-def read_frame(nm):
-    bgr = cv2.imread(os.path.join(RAW, nm)) if not os.path.isabs(nm) else cv2.imread(nm)
+def read_frame(nm, bgr=None):
+    if bgr is None:
+        bgr = cv2.imread(os.path.join(RAW, nm)) if not os.path.isabs(nm) else cv2.imread(nm)
     if bgr is None:
         return None
     H, W = bgr.shape[:2]
@@ -394,6 +464,7 @@ def read_frame(nm):
         with torch.no_grad():
             det = stage1([x])[0]
     cards = []
+    POT_INFO = None
     DIAG.clear()
     BRIGHT.clear()
     PATCHES.clear()
@@ -404,6 +475,8 @@ def read_frame(nm):
         # known board/hero slots directly. Recovers cards the detector misses in the overlapping
         # hero fan; a slot with no readable glyph is simply treated as empty.
         for role, sl in SLOTS.items():
+            if role == "pot":
+                continue   # the pot slot is a text band, not a card slot; handled separately below
             y0, y1 = float(sl["y"][0]), float(sl["y"][1])
             wp = band_wp(bgr, y0, y1)
             if wp < 170.0:
@@ -462,7 +535,7 @@ def read_frame(nm):
                     # shows 0.07-0.16 from its white border. Without this, an undealt slot reads as a back.
                     if rect.size == 0 or paper_frac(rect, wp) <= args.nn_card_white:
                         continue
-                    qx0, qy0, qx1, qy1 = rcnn.corner_of(bx, cw, by, by + ch)
+                    qx0, qy0, qx1, qy1 = cg.corner_of(bx, cw, by, by + ch)
                     qx0, qy0 = max(0, int(qx0)), max(0, int(qy0))
                     qx1, qy1 = min(W, int(qx1)), min(H, int(qy1))
                     if qx1 - qx0 < 4 or qy1 - qy0 < 4:
@@ -521,6 +594,25 @@ def read_frame(nm):
                 c["pipy"] = int(qy0 + rb[1]) if rb else None
                 c["role"] = role
                 cards.append(c)
+        # Pot amount: the client prints it at centre screen, just above the board, as
+        # 'Pot: <value>'. This is a text band, not a card slot, so it has its own path in
+        # pot_ocr; see that module for why the glyphs are sliced by column projection.
+        # The value goes through as both the raw glyph string and the chip count, so a
+        # partial read is visible as text rather than silently becoming a wrong number.
+        if POT_BANK and SLOTS.get("pot"):
+            POT_INFO = pot_ocr.read_pot(bgr, SLOTS["pot"], POT_BANK)
+        # Suit by ink colour first: the client's four suit colours are unambiguous, and a colour read does
+        # not depend on the crop matching the trained geometry. The glyph keeps its suit only where colour
+        # abstains (too little saturated ink in the corner), and rank always still comes from the glyph.
+        if args.suit_colour == "on":
+            for c in cards:
+                if c["kind"] != "faceup":
+                    continue
+                s = colour_suit(bgr, c["box"])
+                c["suit_tpl"] = c.get("suit")
+                if s:
+                    c["suit"] = s
+                    c["suit_src"] = "colour"
         # The slot grid and the pip search can both find the same card. Two reads are the same card
         # when their rank glyphs land on the same pixels, which is a better identity key than the slot
         # start: a fanned hand shifts its slots by tens of pixels while the glyph stays put.
@@ -576,8 +668,8 @@ def read_frame(nm):
             if float(sc) < args.thresh:
                 continue
             x0, y0, x1, y1 = [float(v) for v in box.tolist()]
-            for sx0, cw in rcnn.split_slots(x0, y0, x1, y1):
-                qx0, qy0, qx1, qy1 = rcnn.corner_of(sx0, cw, y0, y1)
+            for sx0, cw in cg.split_slots(x0, y0, x1, y1):
+                qx0, qy0, qx1, qy1 = cg.corner_of(sx0, cw, y0, y1)
                 qx0, qy0 = max(0, int(qx0)), max(0, int(qy0))
                 qx1, qy1 = min(W, int(qx1)), min(H, int(qy1))
                 if qx1 - qx0 < 4 or qy1 - qy0 < 4:
@@ -612,6 +704,8 @@ def read_frame(nm):
            "hero": [code(c) for c in hero],
            "backs": sum(1 for c in cards if c["kind"] == "back"),
            "junk": sum(1 for c in cards if c["kind"] in ("junk", "unsure"))}
+    if POT_INFO:
+        res["pot"] = POT_INFO
     suited = [c for c in (board + hero) if c.get("suit")]
     seven = [(he.RV[c["rank"]], c["suit"]) for c in suited]
     bs = [(he.RV[c["rank"]], c["suit"]) for c in board if c.get("suit")]
@@ -658,6 +752,78 @@ def read_frame(nm):
         print(f"  dumped {len(PATCHES)} corner patches -> {out}")
     return res
 
+
+if args.watch:
+    # Live mode. This is the same warm process the batch path uses: cardnn and the pot
+    # glyph bank are already loaded, so a frame costs ~0.1s and there is no per-frame
+    # torch/startup tax (that startup was 4.6s of the 4.65s a fresh single-frame call
+    # used to take). The recording is re-opened per read because ReLive keeps appending to
+    # it; the mp4 index makes the seek to `next_t` cheap rather than a rescan from zero.
+    import av
+    import time as _time
+
+    vpath = args.watch if os.path.isabs(args.watch) else os.path.join(BASE, args.watch)
+    jpath = args.watch_out or os.path.join(BASE, "runs", "table_state", "live.jsonl")
+    jpath = jpath if os.path.isabs(jpath) else os.path.join(BASE, jpath)
+    os.makedirs(os.path.dirname(jpath), exist_ok=True)
+    print(f"watching {vpath} every {args.watch_interval}s -> {jpath}", flush=True)
+
+    # The recording is the whole 2560x1440 desktop; slots.json coordinates are in the
+    # 744x1130 PPPoker-window crop the dataset frames use. config/window.json (written by
+    # tools/calib_window.py) maps one to the other.
+    WIN = None
+    wpath = os.path.join(BASE, "config", "window.json")
+    if os.path.isfile(wpath):
+        with open(wpath, encoding="utf-8") as fh:
+            WIN = {k: v for k, v in json.load(fh).items() if not k.startswith("_")}
+
+    def to_crop(bgr):
+        if not WIN:
+            return bgr
+        c = bgr[WIN["y"]:WIN["y"] + WIN["h"], WIN["x"]:WIN["x"] + WIN["w"]]
+        return cv2.resize(c, (WIN["read_w"], WIN["read_h"]), interpolation=cv2.INTER_AREA)
+
+    next_t = 0.0 if args.watch_from is None else float(args.watch_from)
+    done = 0
+    misses = 0
+    with open(jpath, "a", encoding="utf-8") as fh:
+        while args.watch_frames == 0 or done < args.watch_frames:
+            got = None
+            try:
+                with av.open(vpath) as c:
+                    s = c.streams.video[0]
+                    c.seek(int(next_t / s.time_base), stream=s, backward=True)
+                    for f in c.decode(s):
+                        t = float(f.pts * s.time_base)
+                        if t < next_t:
+                            continue
+                        got = (t, f.to_ndarray(format="bgr24"))
+                        break
+            except av.Error as e:
+                print(f"  decode error at t={next_t:.1f}: {e}", flush=True)
+            if got is None:
+                # The recording has not reached this far yet: it is still being written.
+                misses += 1
+                if misses > 120:
+                    print("no new frames for 2 minutes, stopping", flush=True)
+                    break
+                _time.sleep(max(0.25, args.watch_interval))
+                continue
+            misses = 0
+            t, bgr = got
+            bgr = to_crop(bgr)
+            res = read_frame(f"live_t{int(round(t * 100)):d}", bgr=bgr)
+            if res:
+                res["t"] = round(t, 2)
+                fh.write(json.dumps(res, ensure_ascii=False) + "\n")
+                fh.flush()
+                print(f"t={t:8.2f} cards={res['cards']} readable={res['readable']} "
+                      f"board={','.join(res['board']) or '-'} hero={','.join(res['hero']) or '-'} "
+                      f"hand={res.get('hand', '-')} pot={(res.get('pot') or {}).get('text', '-')}",
+                      flush=True)
+            done += 1
+            next_t = t + args.watch_interval
+    sys.exit(0)
 
 names = args.images
 if not names:

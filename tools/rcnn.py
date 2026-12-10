@@ -37,27 +37,10 @@ def replace_bn(mod):
             replace_bn(child)
 
 
-def split_slots(x0, y0, x1, y1, max_cards=6):
-    """Split a card_any box into per-card slots.
-
-    A fan of n overlapping cards is card_w wide plus (n-1) partial overlaps of about
-    0.65 * card_w, where the client's card aspect is card_w = h / 1.6. Returns
-    [(slot_x0, slot_w), ...] left to right.
-    """
-    bw, bh = x1 - x0, y1 - y0
-    card_w = bh / 1.6
-    if bw < 1.35 * card_w:
-        k = 1
-    else:
-        k = max(1, min(max_cards, 1 + int(round((bw - card_w) / (0.65 * card_w)))))
-    step = card_w if k == 1 else (bw - card_w) / (k - 1)
-    return [(x0 + i * step, card_w) for i in range(k)]
-
-
-def corner_of(sx0, card_w, y0, y1):
-    """Index-pip window of a face-up card slot (top-left corner)."""
-    bh = y1 - y0
-    return (sx0 + 0.05 * card_w, y0 + 0.05 * bh, sx0 + 0.45 * card_w, y0 + 0.45 * bh)
+# split_slots / corner_of are pure geometry and now live in card_geom.py so that
+# table_state.py can use them without importing this module's torch. Re-imported here
+# so existing callers (train_cards.py, table_state's stage-1 path) keep working.
+from card_geom import split_slots, corner_of  # noqa: F401  (re-export)
 
 
 def load(weights=os.path.join(BASE, "runs", "frcnn_r50_v2", "best.pt"), device=None):

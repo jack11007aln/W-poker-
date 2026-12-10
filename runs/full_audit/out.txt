@@ -1,0 +1,37 @@
+﻿canonical felt 69,193,688,1088 619x895 aspect(w/h)=0.692
+
+Screenshot 2026-12-10 091244  2310x1288
+  felt found 396,295,987,1103 = 591x808 aspect=0.731 mask_level=0
+  register: {'ok': True, 'scale': 0.8983743016759778, 'mask_level': 0, 'dx': 334.01217318435755, 'dy': 120.61375977653628, 'felt': (np.int32(396), np.int32(295), np.int32(987), np.int32(1103)), 'note': None, 'bbox_scale': 0.9027932960893855, 'iou': 0.9314395334951024, 'bbox_err_pct': 0.48948019801979825}
+  residual: re-fit IoU 0.9323 at anchor offset dx=+0 dy=+0 (anchor [69, 193, 688, 1088])
+    seat_tl_stack  '555'      -> 555 conf=0.9988266428311666 raw='555' 
+    seat_tr_stack  'None'     -> None conf=None raw=None no stack line in this grid (yellow ink 30 < 40)
+    seat_ml_stack  '3.53M'    -> 3530000 conf=0.9963257908821106 raw='3.5' 
+    seat_mr_stack  '2,440'    -> 2440 conf=0.8147551357746124 raw='440' 
+    hero_stack     '966K'     -> 966000 conf=0.9990600198507309 raw='966K' 
+    pot            {'text': '1176K', 'amount': 1176000, 'glyphs': 5, 'conf': 0.412}
+  saved C:\Users\jacka\Documents\Strata\Workspace\poker\runs\full_audit\reg_Screenshot 2026-12-10 091244.png 744x1240
+
+Screenshot 2026-12-10 091326  2550x1294
+  felt found 506,252,1087,1106 = 581x854 aspect=0.680 mask_level=0
+  register: {'ok': True, 'scale': 0.8910614525139665, 'mask_level': 0, 'dx': 458.51675977653633, 'dy': 126.02513966480447, 'felt': (np.int32(506), np.int32(252), np.int32(1087), np.int32(1106)), 'note': None, 'bbox_scale': 0.9541899441340782, 'iou': 0.8091214199150917, 'bbox_err_pct': 6.615925058548}
+  residual: re-fit IoU 0.8044 at anchor offset dx=+3 dy=+3 (anchor [69, 193, 688, 1088])
+    seat_tl_stack  '525'      -> 525 conf=0.9990929762522379 raw='5' 
+    seat_tr_stack  '51M'      -> 51000000 conf=0.996466875076294 raw='5' 
+    seat_ml_stack  'None'     -> None conf=None raw=None no stack line in this grid (yellow ink 0 < 40)
+    seat_mr_stack  'None'     -> None conf=None raw=None no stack line in this grid (yellow ink 0 < 40)
+    hero_stack     '1.03M'    -> 1030000 conf=0.9981242179870605 raw='1.0' 
+    pot            None
+  saved C:\Users\jacka\Documents\Strata\Workspace\poker\runs\full_audit\reg_Screenshot 2026-12-10 091326.png 744x1240
+
+Screenshot 2026-12-10 091351  2555x1292
+  felt found 508,251,1081,1133 = 573x882 aspect=0.650 mask_level=0
+  register: {'ok': True, 'scale': 0.8974536312849162, 'mask_level': 0, 'dx': 458.07569944134076, 'dy': 124.79144916201119, 'felt': (np.int32(508), np.int32(251), np.int32(1081), np.int32(1133)), 'note': None, 'bbox_scale': 0.9854748603351955, 'iou': 0.8457123751872819, 'bbox_err_pct': 8.931859410430842}
+  residual: re-fit IoU 0.8452 at anchor offset dx=+0 dy=+0 (anchor [69, 193, 688, 1088])
+    seat_tl_stack  'None'     -> None conf=None raw=None no stack line in this grid (yellow ink 0 < 40)
+    seat_tr_stack  '5.36M'    -> 5360000 conf=0.9547428846359253 raw='5.' 
+    seat_ml_stack  'None'     -> None conf=None raw='1M' reading does not parse as an amount
+    seat_mr_stack  '998K'     -> 998000 conf=0.9958390444517136 raw='998K' 
+    hero_stack     '929,878'  -> 929878 conf=0.9997666307858059 raw='929,878' 
+    pot            {'text': '252K', 'amount': 252000, 'glyphs': 4, 'conf': 0.206}
+  saved C:\Users\jacka\Documents\Strata\Workspace\poker\runs\full_audit\reg_Screenshot 2026-12-10 091351.png 744x1240

@@ -1,0 +1,168 @@
+﻿frames in both runs: 97
+
+committed-correct hero cards lost by the trim: 326   (cards the trim recovered: 12)
+invented cards: committed 25 -> trim 1075 299
+frames where the trim is worse: 96
+
+f00120s_003600.jpg     LOST=js,5c,7d         invented committed=kd         trim=kh,jh,5h,7h
+                       truth=5c,7d,8h,9h,js
+                       committed=5c,7d,8h,js,kd
+                       trim1075 =5h,7h,8h,jh,kh
+f00123s_003690.jpg     LOST=js,5c,7d         invented committed=kd         trim=jh,5h,7h
+                       truth=5c,7d,8h,js,kh
+                       committed=5c,7d,8h,js,kd
+                       trim1075 =5h,7h,8h,jh,kh
+f00203s_006090.jpg     LOST=8d,8c,ad         invented committed=-          trim=8h,ah,jh
+                       truth=4h,8c,8d,ad,qs
+                       committed=4h,8c,8d,ad,qs
+                       trim1075 =4h,8h,ah,jh,qs
+f00251s_007530.jpg     LOST=3d,7s,jd         invented committed=10?        trim=3h,7h,jh
+                       truth=10h,3d,7s,9h,jd
+                       committed=10?,3d,7s,9h,jd
+                       trim1075 =10h,3h,7h,9h,jh
+f00373s_011190.jpg     LOST=4d,7s,9d,10c     invented committed=kd         trim=4h,7h,9h,10h
+                       truth=10c,4d,7s,9d,kh
+                       committed=10c,4d,7s,9d,kd
+                       trim1075 =10h,4h,7h,9h,kh
+f00389s_011670.jpg     LOST=4d,7s,9d,10c     invented committed=-          trim=4h,7h,9h,10h
+                       truth=10c,4d,7s,9d,kh
+                       committed=10c,4d,7s,9d,kh
+                       trim1075 =10h,4h,7h,9h,kh
+f00424s_012720.jpg     LOST=6d,5c,9c,8s,jc   invented committed=-          trim=6h,5h,9h,8h,jh
+                       truth=5c,6d,8s,9c,jc
+                       committed=5c,6d,8s,9c,jc
+                       trim1075 =5h,6h,8h,9h,jh
+f00510s_015300.jpg     LOST=2s,10s,5d,2c     invented committed=-          trim=10h,5h
+                       truth=10s,2c,2h,2s,5d
+                       committed=10s,2c,2h,2s,5d
+                       trim1075 =10h,2h,5h
+f00515s_015450.jpg     LOST=2s,10s,5d,2c     invented committed=-          trim=10h,5h
+                       truth=10s,2c,2h,2s,5d
+                       committed=10s,2c,2h,2s,5d
+                       trim1075 =10h,2h,5h
+f00525s_015750.jpg     LOST=2s,10s,5d,2c     invented committed=7h         trim=10h,5h
+                       truth=10s,2c,2h,2s,5d
+                       committed=10s,2c,2s,5d,7h
+                       trim1075 =10h,2h,5h
+f00615s_018450.jpg     LOST=js,ad,2d         invented committed=-          trim=jh,ah
+                       truth=2d,2h,ad,js,kh
+                       committed=2d,2h,ad,js,kh
+                       trim1075 =2h,ah,jh,kh
+f00649s_019470.jpg     LOST=7c,8d            invented committed=-          trim=7h,8h
+                       truth=6h,7c,8d,ah,qc
+                       committed=6h,7c,8d,ah,qc
+                       trim1075 =6h,7h,8h,ah,qc
+f00770s_023100.jpg     LOST=8d,6s,3s         invented committed=-          trim=8h,6h,3h
+                       truth=3s,6s,8d,jh,qs
+                       committed=3s,6s,8d,jh,qs
+                       trim1075 =3h,6h,8h,jh,qs
+f00822s_024660.jpg     LOST=8s,7s,ks,5d,kc   invented committed=-          trim=8h,7h,5h,kh
+                       truth=5d,7s,8s,kc,ks
+                       committed=5d,7s,8s,kc,ks
+                       trim1075 =5h,7h,8h,kh
+f00863s_025890.jpg     LOST=kd,kc,7c         invented committed=-          trim=7?,kh,7h
+                       truth=10h,7c,kc,kd,qs
+                       committed=10h,7c,kc,kd,qs
+                       trim1075 =10h,7?,7h,kh,qs
+f01030s_030900.jpg     LOST=8c,kc,2c,2s      invented committed=-          trim=8h,kh,2h
+                       truth=2c,2s,5h,8c,kc
+                       committed=2c,2s,5h,8c,kc
+                       trim1075 =2h,5h,8h,kh
+f01105s_033150.jpg     LOST=8s,qh,jc         invented committed=-          trim=8h,jh
+                       truth=3h,8s,ah,jc,qh
+                       committed=3h,8s,ah,jc,qh
+                       trim1075 =3h,8h,ah,jh
+f01199s_035970.jpg     LOST=7s,4d            invented committed=-          trim=4h
+                       truth=2h,3h,4d,7h,7s
+                       committed=2h,3h,4d,7h,7s
+                       trim1075 =2h,3h,4h,7h
+f01220s_036600.jpg     LOST=10d,10c,4s       invented committed=-          trim=10h
+                       truth=10c,10d,4h,4s,qh
+                       committed=10c,10d,4h,4s,qh
+                       trim1075 =10h,4h,qh
+f01271s_038130.jpg     LOST=kd,4c,ad,10d,6s  invented committed=-          trim=kh,4h,ah,10h,6h
+                       truth=10d,4c,6s,ad,kd
+                       committed=10d,4c,6s,ad,kd
+                       trim1075 =10h,4h,6h,ah,kh
+f01358s_040740.jpg     LOST=8c,2d,6d,5s      invented committed=-          trim=8h,2h,3h,6h,5h
+                       truth=2d,3d,5s,6d,8c
+                       committed=2d,5s,6d,8c
+                       trim1075 =2h,3h,5h,6h,8h
+f01483s_044490.jpg     LOST=qd,kc,9d,4c,6s   invented committed=-          trim=qh,kh,9h,4h,6h
+                       truth=4c,6s,9d,kc,qd
+                       committed=4c,6s,9d,kc,qd
+                       trim1075 =4h,6h,9h,kh,qh
+f01488s_044640.jpg     LOST=2c               invented committed=ah,3h      trim=2h
+                       truth=2c
+                       committed=2c,3h,ah
+                       trim1075 =2h
+f01501s_045030.jpg     LOST=2c,10s,jc,3d     invented committed=-          trim=2h,10h,jh,3h
+                       truth=10s,2c,3d,jc,qs
+                       committed=10s,2c,3d,jc,qs
+                       trim1075 =10h,2h,3h,jh,qs
+f01562s_046860.jpg     LOST=4c,ks,ac,8c      invented committed=-          trim=4h,kh,ah,8h
+                       truth=10h,4c,8c,ac,ks
+                       committed=10h,4c,8c,ac,ks
+                       trim1075 =10h,4h,8h,ah,kh
+f01653s_049590.jpg     LOST=6d,jd,ks         invented committed=-          trim=6h,jh
+                       truth=4h,6d,jd,kh,ks
+                       committed=4h,6d,jd,kh,ks
+                       trim1075 =4h,6h,jh,kh
+f01657s_049710.jpg     LOST=6d,kh,jd         invented committed=ac         trim=6h,10h,jh
+                       truth=4h,6d,jd,kh,ks
+                       committed=6d,ac,jd,kh
+                       trim1075 =10h,4h,6h,jh
+f01745s_052350.jpg     LOST=5d,8d,2s         invented committed=-          trim=5h,8h,2h
+                       truth=2s,5d,6h,8d,ah
+                       committed=2s,5d,6h,8d,ah
+                       trim1075 =2h,5h,6h,8h,ah
+f01861s_055830.jpg     LOST=7c,8c,3d,ks      invented committed=-          trim=7h,3h,kh
+                       truth=3d,7c,8c,8h,ks
+                       committed=3d,7c,8c,8h,ks
+                       trim1075 =3h,7h,8h,kh
+f01865s_055950.jpg     LOST=7c,8c,3d,ks      invented committed=-          trim=7h,3h,kh
+                       truth=3d,7c,8c,8h,ks
+                       committed=3d,7c,8c,8h,ks
+                       trim1075 =3h,7h,8h,kh
+f01950s_058500.jpg     LOST=9c,5d,2s,kd      invented committed=-          trim=9h,5h,2h,kh
+                       truth=2s,4h,5d,9c,kd
+                       committed=2s,4h,5d,9c,kd
+                       trim1075 =2h,4h,5h,9h,kh
+f02028s_060840.jpg     LOST=10s,9s           invented committed=-          trim=10h
+                       truth=10s,7h,9h,9s,qh
+                       committed=10s,7h,9h,9s,qh
+                       trim1075 =10h,7h,9h,qh
+f02044s_061320.jpg     LOST=10s,9s           invented committed=-          trim=10h
+                       truth=10s,7h,9h,9s,qh
+                       committed=10s,7h,9h,9s,qh
+                       trim1075 =10h,7h,9h,qh
+f02049s_061470.jpg     LOST=9d               invented committed=-          trim=9h,8h
+                       truth=9d
+                       committed=9d
+                       trim1075 =8h,9h
+f02139s_064170.jpg     LOST=as,8s,4c,qh      invented committed=-          trim=ah,8h,4h,3h
+                       truth=4c,8s,as,qc,qh
+                       committed=4c,8s,as,qc,qh
+                       trim1075 =3h,4h,8h,ah,qc
+f02184s_065520.jpg     LOST=qd,7d,8s         invented committed=-          trim=qh,7h
+                       truth=7d,8h,8s,9h,qd
+                       committed=7d,8h,8s,9h,qd
+                       trim1075 =7h,8h,9h,qh
+f02278s_068340.jpg     LOST=6d,7d            invented committed=-          trim=7h
+                       truth=3h,6d,6h,7d,8h
+                       committed=3h,6d,6h,7d,8h
+                       trim1075 =3h,6h,7h,8h
+f02317s_069510.jpg     LOST=9c,5d            invented committed=-          trim=9h,5h
+                       truth=2h,3h,5d,9c,qh
+                       committed=2h,3h,5d,9c,qh
+                       trim1075 =2h,3h,5h,9h,qh
+f02333s_069990.jpg     LOST=9c,qh,5d         invented committed=-          trim=9h,5h
+                       truth=2h,3h,5d,9c,qh
+                       committed=2h,3h,5d,9c,qh
+                       trim1075 =2h,3h,5h,9h
+f02483s_074490.jpg     LOST=3s,ks            invented committed=kd         trim=3h
+                       truth=3s,6h,7h,kh,ks
+                       committed=3s,6h,7h,kd,ks
+                       trim1075 =3h,6h,7h,kh
+
+wrote C:\Users\jacka\Documents\Strata\Workspace\poker\runs\trim_1075_hero.png  (20 frames in 5 rows; orange band = committed, cyan = trimmed)

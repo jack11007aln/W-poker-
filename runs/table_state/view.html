@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Table state — 7 hands</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+ body{margin:0;background:#10151b;color:#e8edf2;font:15px/1.5 system-ui,sans-serif}
+ header.page{padding:22px 28px;border-bottom:1px solid #253040;background:#151c25}
+ h1{margin:0;font-size:19px} .sub{color:#8b9bb0;font-size:13px;margin-top:4px}
+ main{padding:22px 28px;display:grid;gap:16px;max-width:1000px}
+ section.hand{background:#161e28;border:1px solid #253040;border-radius:10px;padding:16px 18px}
+ section.hand header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+ h2{margin:0;font-size:16px} .time{color:#8b9bb0;font-size:13px}
+ .rank{margin-left:auto;background:#1e3a52;color:#8fd0ff;padding:3px 10px;border-radius:20px;font-size:13px}
+ .row{display:flex;gap:14px;align-items:center;padding:5px 0;border-top:1px solid #202b38}
+ label{width:52px;color:#8b9bb0;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+ .card{display:inline-block;min-width:34px;padding:5px 7px;margin-right:5px;background:#f7f9fb;
+        border-radius:5px;font-size:15px;text-align:center}
+ .card b{margin-right:2px} .card.empty{background:#222c38;color:#7c8a9c}
+ .pot{background:#22303f;padding:3px 9px;border-radius:6px;font-weight:600}
+ .delta{color:#5fd08a;font-size:13px;margin-left:5px} .delta.neg{color:#e2725b}
+ .arrow{color:#5c6b7d;margin:0 2px} .none{color:#7c8a9c;font-style:italic}
+ .final{font-weight:700;font-size:17px} .raw{color:#8b9bb0;font-weight:400;font-size:13px}
+ .note{color:#8b9bb0;font-size:13px;max-width:1000px;padding:0 28px 26px}
+</style></head><body>
+<header class="page"><h1>Poker table state</h1>
+<div class="sub">7 hands from <code>hands.jsonl</code> · pot values are OCR reads, shown as the client displayed them</div></header>
+<main>
+  <section class="hand">
+    <header><h2>Hand 0</h2>
+      <span class="time">t=3301s – 3301s · 1 frame
+      · 1 pot read</span>
+      <span class="rank">not rated</span></header>
+    <div class="row"><label>Board</label><div><span class="none">no board</span></div></div>
+    <div class="row"><label>Hero</label><div><span class="card" style="color:#1b1b1b"><b>9</b>♣</span><span class="card" style="color:#c0392b"><b>A</b>♦</span><span class="card" style="color:#1b1b1b"><b>6</b>♣</span><span class="card" style="color:#1b1b1b"><b>K</b>♠</span><span class="card" style="color:#1b1b1b"><b>A</b>♣</span></div></div>
+    <div class="row"><label>Pot</label><div class="series"><span class='pot'>120K</span></div></div>
+    <div class="row"><label>Final</label><div class="final">120K
+      <span class='raw'>(120K)</span></div></div>
+  </section>
+  <section class="hand">
+    <header><h2>Hand 1</h2>
+      <span class="time">t=3361s – 3411s · 2 frames
+      · 2 pot reads</span>
+      <span class="rank">two pair</span></header>
+    <div class="row"><label>Board</label><div><span class="card" style="color:#1b1b1b"><b>6</b>♣</span><span class="card" style="color:#1b1b1b"><b>2</b>♣</span><span class="card" style="color:#1b1b1b"><b>J</b>♠</span><span class="card" style="color:#c0392b"><b>5</b>♥</span><span class="card" style="color:#c0392b"><b>10</b>♦</span></div></div>
+    <div class="row"><label>Hero</label><div><span class="card" style="color:#1b1b1b"><b>7</b>♠</span><span class="card" style="color:#1b1b1b"><b>J</b>♣</span><span class="card" style="color:#c0392b"><b>5</b>♦</span><span class="card" style="color:#1b1b1b"><b>7</b>♣</span><span class="card" style="color:#c0392b"><b>8</b>♦</span></div></div>
+    <div class="row"><label>Pot</label><div class="series"><span class='pot'>50,000</span> <span class='arrow'>→</span> <span class='pot'>450K</span><span class='delta'>+400K</span></div></div>
+    <div class="row"><label>Final</label><div class="final">450K
+      <span class='raw'>(450K)</span></div></div>
+  </section>
+  <section class="hand">
+    <header><h2>Hand 2</h2>
+      <span class="time">t=3421s – 3421s · 1 frame
+      · 0 pot reads</span>
+      <span class="rank">not rated</span></header>
+    <div class="row"><label>Board</label><div><span class="card" style="color:#1b1b1b"><b>J</b>♠</span><span class="card" style="color:#c0392b"><b>5</b>♥</span><span class="card" style="color:#c0392b"><b>10</b>♦</span></div></div>
+    <div class="row"><label>Hero</label><div><span class="card" style="color:#1b1b1b"><b>7</b>♠</span><span class="card" style="color:#1b1b1b"><b>J</b>♣</span><span class="card" style="color:#c0392b"><b>5</b>♦</span></div></div>
+    <div class="row"><label>Pot</label><div class="series"><span class='none'>no pot read in this hand</span></div></div>
+    <div class="row"><label>Final</label><div class="final">—
+      </div></div>
+  </section>
+  <section class="hand">
+    <header><h2>Hand 3</h2>
+      <span class="time">t=3481s – 3501s · 2 frames
+      · 2 pot reads</span>
+      <span class="rank">one pair</span></header>
+    <div class="row"><label>Board</label><div><span class="card" style="color:#1b1b1b"><b>3</b>♠</span><span class="card" style="color:#1b1b1b"><b>8</b>♠</span><span class="card" style="color:#1b1b1b"><b>3</b>♣</span></div></div>
+    <div class="row"><label>Hero</label><div><span class="card" style="color:#1b1b1b"><b>6</b>♣</span><span class="card" style="color:#1b1b1b"><b>Q</b>♣</span><span class="card" style="color:#1b1b1b"><b>A</b>♠</span><span class="card" style="color:#c0392b"><b>5</b>♥</span><span class="card" style="color:#c0392b"><b>9</b>♥</span></div></div>
+    <div class="row"><label>Pot</label><div class="series"><span class='pot'>40,000</span> <span class='arrow'>→</span> <span class='pot'>410K</span><span class='delta'>+370K</span></div></div>
+    <div class="row"><label>Final</label><div class="final">410K
+      <span class='raw'>(410K)</span></div></div>
+  </section>
+  <section class="hand">
+    <header><h2>Hand 4</h2>
+      <span class="time">t=3541s – 3541s · 1 frame
+      · 1 pot read</span>
+      <span class="rank">not rated</span></header>
+    <div class="row"><label>Board</label><div><span class="none">no board</span></div></div>
+    <div class="row"><label>Hero</label><div><span class="card" style="color:#c0392b"><b>6</b>♦</span><span class="card" style="color:#1b1b1b"><b>4</b>♣</span><span class="card" style="color:#1b1b1b"><b>10</b>♠</span><span class="card" style="color:#1b1b1b"><b>6</b>♠</span><span class="card" style="color:#c0392b"><b>2</b>♥</span></div></div>
+    <div class="row"><label>Pot</label><div class="series"><span class='pot'>78,000</span></div></div>
+    <div class="row"><label>Final</label><div class="final">78K
+      <span class='raw'>(78,000)</span></div></div>
+  </section>
+  <section class="hand">
+    <header><h2>Hand 5</h2>
+      <span class="time">t=3601s – 3601s · 1 frame
+      · 1 pot read</span>
+      <span class="rank">one pair</span></header>
+    <div class="row"><label>Board</label><div><span class="card" style="color:#c0392b"><b>4</b>♥</span><span class="card" style="color:#1b1b1b"><b>8</b>♣</span><span class="card" style="color:#1b1b1b"><b>5</b>♣</span></div></div>
+    <div class="row"><label>Hero</label><div><span class="card" style="color:#c0392b"><b>A</b>♦</span><span class="card" style="color:#1b1b1b"><b>7</b>♣</span><span class="card" style="color:#1b1b1b"><b>J</b>♣</span><span class="card" style="color:#c0392b"><b>10</b>♦</span><span class="card" style="color:#c0392b"><b>4</b>♦</span></div></div>
+    <div class="row"><label>Pot</label><div class="series"><span class='pot'>720K</span></div></div>
+    <div class="row"><label>Final</label><div class="final">720K
+      <span class='raw'>(720K)</span></div></div>
+  </section>
+  <section class="hand">
+    <header><h2>Hand 6</h2>
+      <span class="time">t=3661s – 3661s · 1 frame
+      · 1 pot read</span>
+      <span class="rank">not rated</span></header>
+    <div class="row"><label>Board</label><div><span class="none">no board</span></div></div>
+    <div class="row"><label>Hero</label><div><span class="card" style="color:#c0392b"><b>10</b>♥</span><span class="card" style="color:#c0392b"><b>K</b>♥</span><span class="card" style="color:#1b1b1b"><b>5</b>♣</span><span class="card" style="color:#1b1b1b"><b>Q</b>♠</span><span class="card" style="color:#1b1b1b"><b>7</b>♠</span></div></div>
+    <div class="row"><label>Pot</label><div class="series"><span class='pot'>610K</span></div></div>
+    <div class="row"><label>Final</label><div class="final">610K
+      <span class='raw'>(610K)</span></div></div>
+  </section></main>
+<p class="note">A pot series lists every distinct value the reader saw, with the change each step represents.
+Single-frame hands cannot have a series — the sampler only visits one minute of the hand.
+Stacks are not shown: the per-seat number reader is not working yet, so contributions cannot be attributed to a player.</p>
+</body></html>

@@ -1,0 +1,94 @@
+﻿
+--- hero: 23 frames with a problem
+f00120s_003600.jpg     missed=9h             invented=kd           wrong=-         
+                       truth=5c,7d,8h,9h,js
+                       read  =5c,7d,8h,js,kd
+f00373s_011190.jpg     missed=kh             invented=-            wrong=kd        
+                       truth=10c,4d,7s,9d,kh
+                       read  =10c,4d,7s,9d,kd
+f01488s_044640.jpg     missed=-              invented=ah,3h        wrong=-         
+                       truth=2c
+                       read  =2c,3h,ah
+f01657s_049710.jpg     missed=4h,ks          invented=ac           wrong=-         
+                       truth=4h,6d,jd,kh,ks
+                       read  =6d,ac,jd,kh
+f00123s_003690.jpg     missed=kh             invented=-            wrong=kd        
+                       truth=5c,7d,8h,js,kh
+                       read  =5c,7d,8h,js,kd
+f00251s_007530.jpg     missed=10h            invented=-            wrong=10?       
+                       truth=10h,3d,7s,9h,jd
+                       read  =10?,3d,7s,9h,jd
+f00525s_015750.jpg     missed=2h             invented=7h           wrong=-         
+                       truth=10s,2c,2h,2s,5d
+                       read  =10s,2c,2s,5d,7h
+f01358s_040740.jpg     missed=3d             invented=-            wrong=-         
+                       truth=2d,3d,5s,6d,8c
+                       read  =2d,5s,6d,8c
+f02483s_074490.jpg     missed=kh             invented=-            wrong=kd        
+                       truth=3s,6h,7h,kh,ks
+                       read  =3s,6h,7h,kd,ks
+f03604s_108120.jpg     missed=6d             invented=4h           wrong=-         
+                       truth=10d,6d,7c,ad,jc
+                       read  =10d,4h,7c,ad,jc
+vid_t00370.jpg         missed=kh             invented=-            wrong=kd        
+                       truth=10c,4d,7s,9d,kh
+                       read  =10c,4d,7s,9d,kd
+vid_t00590.jpg         missed=6c,2c          invented=7h,9c        wrong=-         
+                       truth=2c,6c,ad,jd,qc
+                       read  =7h,9c,ad,jd,qc
+vid_t00110.jpg         missed=kh             invented=4h           wrong=-         
+                       truth=5c,7d,8h,js,kh
+                       read  =4h,5c,7d,8h,js
+vid_t00240.jpg         missed=8c,qs          invented=9c           wrong=q?        
+                       truth=4h,8c,8d,ad,qs
+                       read  =4h,8d,9c,ad,q?
+vid_t03601.jpg         missed=6d             invented=4h           wrong=-         
+                       truth=10d,6d,7c,ad,jc
+                       read  =10d,4h,7c,ad,jc
+vid_t00500.jpg         missed=3h             invented=jh           wrong=-         
+                       truth=10s,3h,4c,5h,kc
+                       read  =10s,4c,5h,jh,kc
+vid_t00510.jpg         missed=2s             invented=-            wrong=-         
+                       truth=10s,2c,2h,2s,5d
+                       read  =10s,2c,2h,5d
+vid_t01060.jpg         missed=8c,5h          invented=9c           wrong=5?        
+                       truth=2c,2s,5h,8c,kc
+                       read  =2c,2s,5?,9c,kc
+vid_t01250.jpg         missed=10c            invented=-            wrong=10h       
+                       truth=10c,10d,4h,4s,qh
+                       read  =10d,10h,4h,4s,qh
+vid_t01680.jpg         missed=ks             invented=-            wrong=4h        
+                       truth=2d,4s,9s,jd,ks
+                       read  =2d,4h,4s,9s,jd
+vid_t01830.jpg         missed=kh             invented=-            wrong=kd        
+                       truth=2d,9s,ah,kh,qd
+                       read  =2d,9s,ah,kd,qd
+vid_t02081.jpg         missed=4c             invented=-            wrong=4h        
+                       truth=4c,8d,9d,kc,qs
+                       read  =4h,8d,9d,kc,qs
+vid_t02161.jpg         missed=4c             invented=-            wrong=4h        
+                       truth=4c,8s,as,qc,qh
+                       read  =4h,8s,as,qc,qh
+--- board: 2 frames with a problem
+f01950s_058500.jpg     missed=9d,2d          invented=-            wrong=-         
+                       truth=10c,2d,9d,kc,qc
+                       read  =10c,kc,qc
+vid_t01540.jpg         missed=4h,jd          invented=-            wrong=-         
+                       truth=4h,5h,ad,as,jd
+                       read  =5h,ad,as
+py : Traceback (most recent call last):
+At line:1 char:129
++ ... ew($false); py -3 poker/tools/_miss_report.py *> poker/runs/miss_repo ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\jacka\Documents\Strata\Workspace\poker\tools\_miss_report.py", line 90, in <module>
+    cv2.imwrite(out, np.vstack(grid))
+                     ^^^^^^^^^^^^^^^
+  File "C:\Users\jacka\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\_core\shape_base.py", line 290, 
+in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 
+1, the array at index 0 has size 1920 and the array at index 5 has size 1440

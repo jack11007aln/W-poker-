@@ -1,0 +1,21 @@
+{
+ "canon_w": 744,
+ "canon_h": 1130,
+ "felt": [
+  69,
+  193,
+  688,
+  1088
+ ],
+ "felt_spread_across_photos": [
+  50,
+  1,
+  7,
+  9
+ ],
+ "measured_from": [
+  "p1_showdown.jpg",
+  "p2_preflop.jpg",
+  "p3_flop.jpg"
+ ]
+}

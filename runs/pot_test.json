@@ -1,0 +1,92 @@
+[
+ {
+  "frame": "vid_t03601.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "4h",
+   "8c",
+   "5c"
+  ],
+  "hero": [
+   "ad",
+   "7c",
+   "jc",
+   "10d",
+   "4d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "720K",
+   "amount": 720000,
+   "glyphs": 4,
+   "conf": 0.766
+  },
+  "hand": "one pair",
+  "hand_code": [
+   1,
+   [
+    4,
+    14,
+    8,
+    5
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t01530.jpg",
+  "cards": 8,
+  "readable": 8,
+  "board": [
+   "4h",
+   "5h",
+   "ad"
+  ],
+  "hero": [
+   "2c",
+   "qs",
+   "jc",
+   "3d",
+   "4d"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "4.78M",
+   "amount": 4780000,
+   "glyphs": 5,
+   "conf": 0.802
+  },
+  "hand": "straight",
+  "hand_code": [
+   4,
+   [
+    5
+   ]
+  ],
+  "hand_from": 5
+ },
+ {
+  "frame": "vid_t00190.jpg",
+  "cards": 5,
+  "readable": 5,
+  "board": [],
+  "hero": [
+   "8d",
+   "8c",
+   "qs",
+   "4h",
+   "ad"
+  ],
+  "backs": 0,
+  "junk": 0,
+  "pot": {
+   "text": "90,000",
+   "amount": 90000,
+   "glyphs": 6,
+   "conf": 0.609
+  }
+ }
+]

@@ -85,6 +85,11 @@ def table_state(names, tag):
     jpath = os.path.join(RUNS, f"{tag}_{names[0][:6]}.json")
     cmd = [sys.executable, os.path.join(HERE, "table_state.py"), *names, "--json",
            os.path.relpath(jpath, BASE)]
+    # The pot line is only read when a glyph bank exists for this table; it is fitted
+    # by _pot_bank.py from frames whose amount was read by eye, so a new table without
+    # those labels simply gets no pot field rather than a guessed one.
+    if os.path.exists(os.path.join(BASE, "config", "pot_glyphs.json")):
+        cmd += ["--pot-bank"]
     r = subprocess.run(cmd, cwd=HERE, capture_output=True, text=True)
     if not os.path.exists(jpath):
         print(f"  table_state failed: {r.stderr.strip()[:300]}")
@@ -193,6 +198,41 @@ def vote(recs):
     return recs
 
 
+def pot_actions(h):
+    """The pot line as a betting-action series for one hand.
+
+    The client redraws the centre pot line every time any player puts money in, so
+    successive frames carry successive amounts: 78,000 -> 410K -> 720K is three
+    contributions, not three readings of one number. Walk the hand's frames in time
+    order, drop the ones whose pot line did not parse, and collapse a run of equal
+    amounts to a single action -- that run is the same pot re-read, not a call and a
+    raise that happened to cost the same.
+
+    'delta' is the size of the contribution that action represents. A negative delta
+    is recorded, not hidden: it is either the hand ending (the client resets the line
+    for the next hand) or a misread glyph, and both are worth seeing in the record.
+
+    This is only as fine-grained as the frame sampler. Frames are grabbed every
+    STEP_S seconds, so two bets landing between one sample and the next arrive as a
+    single combined jump -- the delta is real, but it is the sum of those bets.
+    """
+    tsec = lambda r: int(os.path.splitext(r["frame"])[0].split("_t")[-1]) if "_t" in r["frame"] else -1
+    out = []
+    prev = None
+    for r in h:
+        p = r.get("pot")
+        if not p or p.get("amount") is None:
+            continue
+        amt = p["amount"]
+        if amt == prev:
+            continue
+        out.append({"t": tsec(r), "frame": r["frame"], "text": p["text"],
+                    "amount": amt, "delta": None if prev is None else amt - prev,
+                    "conf": p.get("conf")})
+        prev = amt
+    return out
+
+
 def main():
     argv = [a for a in sys.argv[1:] if a != "--dry-run"]
     dry = "--dry-run" in sys.argv
@@ -247,11 +287,17 @@ def main():
             if rated:
                 n_rated += 1
             tsec = lambda r: int(os.path.splitext(r["frame"])[0].split("_t")[-1]) if "_t" in r["frame"] else -1
+            acts = pot_actions(h)
+            lastpot = acts[-1] if acts else None
             fh.write(json.dumps({"hand": i, "t0": tsec(h[0]), "t1": tsec(h[-1]),
                                  "frames": len(h), "hero": rep["hero_v"], "board": rep["board_v"],
                                  "hand_name": rated,
+                                 "pot": lastpot["amount"] if lastpot else None,
+                                 "pot_text": lastpot["text"] if lastpot else None,
+                                 "pot_reads": sum(1 for r in h if r.get("pot")),
+                                 "pot_actions": acts,
                                  "suit_guess": rep.get("hand_v_suit_guess", False),
-                                 "disagree": len({tuple(r["hero"]) for r in h}),
+                                 "disagree": len({tuple(r["hero"]) for r in h}) - 1,
                                  "backs": sum(r["backs"] for r in h),
                                  "junk": sum(r["junk"] for r in h),
                                  "frames_seen": [r["frame"] for r in h]}, ensure_ascii=False) + "\n")
