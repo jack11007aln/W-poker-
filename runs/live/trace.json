@@ -1,0 +1,1064 @@
+[
+ {
+  "frame": "live_171549",
+  "stages": {
+   "register_ms": 1417.2,
+   "normalise_ms": 2.5,
+   "total_ms": 1419.7,
+   "read_ms": 51858.7,
+   "grab_ms": 84.4
+  },
+  "grids": [
+   {
+    "grid": "seat_tl_stack",
+    "reader": "stack",
+    "dest": "seats.tl.stack",
+    "box": [
+     35,
+     395,
+     129,
+     425
+    ],
+    "ms": 10577.7,
+    "amount": 2460000,
+    "text": "2.46M",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "seat_tr_stack",
+    "reader": "stack",
+    "dest": "seats.tr.stack",
+    "box": [
+     631,
+     396,
+     713,
+     425
+    ],
+    "ms": 9524.4,
+    "amount": 2800000,
+    "text": "2.8M",
+    "conf": 0.992,
+    "why": null
+   },
+   {
+    "grid": "seat_ml_stack",
+    "reader": "stack",
+    "dest": "seats.ml.stack",
+    "box": [
+     46,
+     787,
+     120,
+     820
+    ],
+    "ms": 8515.4,
+    "amount": 27000,
+    "text": "27K",
+    "conf": 0.954,
+    "why": null
+   },
+   {
+    "grid": "seat_mr_stack",
+    "reader": "stack",
+    "dest": "seats.mr.stack",
+    "box": [
+     625,
+     788,
+     721,
+     823
+    ],
+    "ms": 10518.8,
+    "amount": 6240000,
+    "text": "6.24M",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "hero_stack",
+    "reader": "stack",
+    "dest": "hero.stack",
+    "box": [
+     332,
+     1107,
+     426,
+     1149
+    ],
+    "ms": 8312.1,
+    "amount": 2510000,
+    "text": "2.51M",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "pot",
+    "reader": "pot",
+    "dest": "pot.amount",
+    "box": [
+     323,
+     384,
+     563,
+     416
+    ],
+    "ms": 2373.9,
+    "amount": 120000,
+    "text": "120K",
+    "conf": 0.993,
+    "why": null
+   },
+   {
+    "grid": "blinds",
+    "reader": "none",
+    "dest": "blinds.text",
+    "box": [
+     230,
+     584,
+     512,
+     614
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no reader implemented"
+   },
+   {
+    "grid": "seat_tl_bet",
+    "reader": "bet",
+    "dest": "seats.tl.bet",
+    "box": [
+     286,
+     322,
+     384,
+     374
+    ],
+    "ms": 642.8,
+    "amount": 10,
+    "text": "10,",
+    "conf": 0.969,
+    "why": null
+   },
+   {
+    "grid": "seat_tr_bet",
+    "reader": "bet",
+    "dest": "seats.tr.bet",
+    "box": [
+     438,
+     352,
+     534,
+     404
+    ],
+    "ms": 0.1,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no chip ink in the bet grid"
+   },
+   {
+    "grid": "seat_ml_bet",
+    "reader": "bet",
+    "dest": "seats.ml.bet",
+    "box": [
+     170,
+     772,
+     268,
+     822
+    ],
+    "ms": 0.1,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no chip ink in the bet grid"
+   },
+   {
+    "grid": "seat_mr_bet",
+    "reader": "bet",
+    "dest": "seats.mr.bet",
+    "box": [
+     440,
+     772,
+     538,
+     822
+    ],
+    "ms": 590.3,
+    "amount": 10,
+    "text": "10",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "hero_bet",
+    "reader": "bet",
+    "dest": "hero.bet",
+    "box": [
+     308,
+     892,
+     405,
+     940
+    ],
+    "ms": 803.1,
+    "amount": 2000,
+    "text": "20,00",
+    "conf": 0.882,
+    "why": null
+   },
+   {
+    "grid": "seat_tl_badge",
+    "reader": "out",
+    "dest": "seats.tl.action",
+    "box": [
+     18,
+     262,
+     122,
+     300
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_tr_badge",
+    "reader": "out",
+    "dest": "seats.tr.action",
+    "box": [
+     588,
+     262,
+     722,
+     300
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_ml_badge",
+    "reader": "out",
+    "dest": "seats.ml.action",
+    "box": [
+     12,
+     652,
+     128,
+     690
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_mr_badge",
+    "reader": "out",
+    "dest": "seats.mr.action",
+    "box": [
+     588,
+     652,
+     722,
+     690
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "hero_badge",
+    "reader": "out",
+    "dest": "hero.action",
+    "box": [
+     258,
+     968,
+     382,
+     1000
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit",
+    "reader": "out",
+    "dest": "seats.tl.won",
+    "box": [
+     18,
+     208,
+     130,
+     252
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_mr",
+    "reader": "out",
+    "dest": "seats.mr.won",
+    "box": [
+     612,
+     208,
+     722,
+     252
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_ml",
+    "reader": "out",
+    "dest": "seats.ml.won",
+    "box": [
+     12,
+     598,
+     128,
+     642
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_hero",
+    "reader": "out",
+    "dest": "hero.won",
+    "box": [
+     258,
+     914,
+     382,
+     958
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   }
+  ],
+  "register": {
+   "scale": 0.7936,
+   "dx": 385.2,
+   "dy": 264.8,
+   "iou": 0.9383
+  }
+ },
+ {
+  "frame": "live_171642",
+  "stages": {
+   "register_ms": 863.1,
+   "normalise_ms": 2.1,
+   "total_ms": 865.2,
+   "read_ms": 36635.2,
+   "grab_ms": 53.2
+  },
+  "grids": [
+   {
+    "grid": "seat_tl_stack",
+    "reader": "stack",
+    "dest": "seats.tl.stack",
+    "box": [
+     35,
+     395,
+     129,
+     425
+    ],
+    "ms": 5470.5,
+    "amount": 5030000,
+    "text": "5.03M",
+    "conf": 0.998,
+    "why": null
+   },
+   {
+    "grid": "seat_tr_stack",
+    "reader": "stack",
+    "dest": "seats.tr.stack",
+    "box": [
+     631,
+     396,
+     713,
+     425
+    ],
+    "ms": 5072.6,
+    "amount": 261518,
+    "text": "261,518",
+    "conf": 1.0,
+    "why": null
+   },
+   {
+    "grid": "seat_ml_stack",
+    "reader": "stack",
+    "dest": "seats.ml.stack",
+    "box": [
+     46,
+     787,
+     120,
+     820
+    ],
+    "ms": 4106.6,
+    "amount": 950,
+    "text": "950",
+    "conf": 0.998,
+    "why": null
+   },
+   {
+    "grid": "seat_mr_stack",
+    "reader": "stack",
+    "dest": "seats.mr.stack",
+    "box": [
+     625,
+     788,
+     721,
+     823
+    ],
+    "ms": 7238.8,
+    "amount": 6240000,
+    "text": "6.24M",
+    "conf": 0.998,
+    "why": null
+   },
+   {
+    "grid": "hero_stack",
+    "reader": "stack",
+    "dest": "hero.stack",
+    "box": [
+     332,
+     1107,
+     426,
+     1149
+    ],
+    "ms": 9086.6,
+    "amount": 2240000,
+    "text": "2.24M",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "pot",
+    "reader": "pot",
+    "dest": "pot.amount",
+    "box": [
+     323,
+     384,
+     563,
+     416
+    ],
+    "ms": 2616.7,
+    "amount": 120000,
+    "text": "120K",
+    "conf": 0.995,
+    "why": null
+   },
+   {
+    "grid": "blinds",
+    "reader": "none",
+    "dest": "blinds.text",
+    "box": [
+     230,
+     584,
+     512,
+     614
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no reader implemented"
+   },
+   {
+    "grid": "seat_tl_bet",
+    "reader": "bet",
+    "dest": "seats.tl.bet",
+    "box": [
+     286,
+     322,
+     384,
+     374
+    ],
+    "ms": 1007.8,
+    "amount": 10,
+    "text": "10,",
+    "conf": 0.964,
+    "why": null
+   },
+   {
+    "grid": "seat_tr_bet",
+    "reader": "bet",
+    "dest": "seats.tr.bet",
+    "box": [
+     438,
+     352,
+     534,
+     404
+    ],
+    "ms": 0.1,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no chip ink in the bet grid"
+   },
+   {
+    "grid": "seat_ml_bet",
+    "reader": "bet",
+    "dest": "seats.ml.bet",
+    "box": [
+     170,
+     772,
+     268,
+     822
+    ],
+    "ms": 900.2,
+    "amount": 20000,
+    "text": "20,000",
+    "conf": 0.988,
+    "why": null
+   },
+   {
+    "grid": "seat_mr_bet",
+    "reader": "bet",
+    "dest": "seats.mr.bet",
+    "box": [
+     440,
+     772,
+     538,
+     822
+    ],
+    "ms": 0.2,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no chip ink in the bet grid"
+   },
+   {
+    "grid": "hero_bet",
+    "reader": "bet",
+    "dest": "hero.bet",
+    "box": [
+     308,
+     892,
+     405,
+     940
+    ],
+    "ms": 1135.1,
+    "amount": 100,
+    "text": "10,0",
+    "conf": 0.982,
+    "why": null
+   },
+   {
+    "grid": "seat_tl_badge",
+    "reader": "out",
+    "dest": "seats.tl.action",
+    "box": [
+     18,
+     262,
+     122,
+     300
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_tr_badge",
+    "reader": "out",
+    "dest": "seats.tr.action",
+    "box": [
+     588,
+     262,
+     722,
+     300
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_ml_badge",
+    "reader": "out",
+    "dest": "seats.ml.action",
+    "box": [
+     12,
+     652,
+     128,
+     690
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_mr_badge",
+    "reader": "out",
+    "dest": "seats.mr.action",
+    "box": [
+     588,
+     652,
+     722,
+     690
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "hero_badge",
+    "reader": "out",
+    "dest": "hero.action",
+    "box": [
+     258,
+     968,
+     382,
+     1000
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit",
+    "reader": "out",
+    "dest": "seats.tl.won",
+    "box": [
+     18,
+     208,
+     130,
+     252
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_mr",
+    "reader": "out",
+    "dest": "seats.mr.won",
+    "box": [
+     612,
+     208,
+     722,
+     252
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_ml",
+    "reader": "out",
+    "dest": "seats.ml.won",
+    "box": [
+     12,
+     598,
+     128,
+     642
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_hero",
+    "reader": "out",
+    "dest": "hero.won",
+    "box": [
+     258,
+     914,
+     382,
+     958
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   }
+  ],
+  "register": {
+   "scale": 0.7854,
+   "dx": 387.8,
+   "dy": 272.4,
+   "iou": 0.9349
+  }
+ },
+ {
+  "frame": "live_171720",
+  "stages": {
+   "register_ms": 1606.2,
+   "normalise_ms": 3.4,
+   "total_ms": 1609.6,
+   "read_ms": 40015.1,
+   "grab_ms": 123.2
+  },
+  "grids": [
+   {
+    "grid": "seat_tl_stack",
+    "reader": "stack",
+    "dest": "seats.tl.stack",
+    "box": [
+     35,
+     395,
+     129,
+     425
+    ],
+    "ms": 9545.4,
+    "amount": 5030000,
+    "text": "5.03M",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "seat_tr_stack",
+    "reader": "stack",
+    "dest": "seats.tr.stack",
+    "box": [
+     631,
+     396,
+     713,
+     425
+    ],
+    "ms": 10431.1,
+    "amount": 1518,
+    "text": "1,518",
+    "conf": 0.994,
+    "why": null
+   },
+   {
+    "grid": "seat_ml_stack",
+    "reader": "stack",
+    "dest": "seats.ml.stack",
+    "box": [
+     46,
+     787,
+     120,
+     820
+    ],
+    "ms": 7137.3,
+    "amount": 700,
+    "text": "0.7K",
+    "conf": 0.979,
+    "why": null
+   },
+   {
+    "grid": "seat_mr_stack",
+    "reader": "stack",
+    "dest": "seats.mr.stack",
+    "box": [
+     625,
+     788,
+     721,
+     823
+    ],
+    "ms": 5274.4,
+    "amount": 6160000,
+    "text": "6.16M",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "hero_stack",
+    "reader": "stack",
+    "dest": "hero.stack",
+    "box": [
+     332,
+     1107,
+     426,
+     1149
+    ],
+    "ms": 5431.3,
+    "amount": 2170000,
+    "text": "2.17M",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "pot",
+    "reader": "pot",
+    "dest": "pot.amount",
+    "box": [
+     323,
+     384,
+     563,
+     416
+    ],
+    "ms": 1681.4,
+    "amount": 330000,
+    "text": "330K",
+    "conf": 0.997,
+    "why": null
+   },
+   {
+    "grid": "blinds",
+    "reader": "none",
+    "dest": "blinds.text",
+    "box": [
+     230,
+     584,
+     512,
+     614
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no reader implemented"
+   },
+   {
+    "grid": "seat_tl_bet",
+    "reader": "bet",
+    "dest": "seats.tl.bet",
+    "box": [
+     286,
+     322,
+     384,
+     374
+    ],
+    "ms": 513.8,
+    "amount": 33,
+    "text": "33",
+    "conf": 0.999,
+    "why": null
+   },
+   {
+    "grid": "seat_tr_bet",
+    "reader": "bet",
+    "dest": "seats.tr.bet",
+    "box": [
+     438,
+     352,
+     534,
+     404
+    ],
+    "ms": 0.1,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no chip ink in the bet grid"
+   },
+   {
+    "grid": "seat_ml_bet",
+    "reader": "bet",
+    "dest": "seats.ml.bet",
+    "box": [
+     170,
+     772,
+     268,
+     822
+    ],
+    "ms": 0.1,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no chip ink in the bet grid"
+   },
+   {
+    "grid": "seat_mr_bet",
+    "reader": "bet",
+    "dest": "seats.mr.bet",
+    "box": [
+     440,
+     772,
+     538,
+     822
+    ],
+    "ms": 0.1,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no chip ink in the bet grid"
+   },
+   {
+    "grid": "hero_bet",
+    "reader": "bet",
+    "dest": "hero.bet",
+    "box": [
+     308,
+     892,
+     405,
+     940
+    ],
+    "ms": 0.1,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "no chip ink in the bet grid"
+   },
+   {
+    "grid": "seat_tl_badge",
+    "reader": "out",
+    "dest": "seats.tl.action",
+    "box": [
+     18,
+     262,
+     122,
+     300
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_tr_badge",
+    "reader": "out",
+    "dest": "seats.tr.action",
+    "box": [
+     588,
+     262,
+     722,
+     300
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_ml_badge",
+    "reader": "out",
+    "dest": "seats.ml.action",
+    "box": [
+     12,
+     652,
+     128,
+     690
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "seat_mr_badge",
+    "reader": "out",
+    "dest": "seats.mr.action",
+    "box": [
+     588,
+     652,
+     722,
+     690
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "hero_badge",
+    "reader": "out",
+    "dest": "hero.action",
+    "box": [
+     258,
+     968,
+     382,
+     1000
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit",
+    "reader": "out",
+    "dest": "seats.tl.won",
+    "box": [
+     18,
+     208,
+     130,
+     252
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_mr",
+    "reader": "out",
+    "dest": "seats.mr.won",
+    "box": [
+     612,
+     208,
+     722,
+     252
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_ml",
+    "reader": "out",
+    "dest": "seats.ml.won",
+    "box": [
+     12,
+     598,
+     128,
+     642
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   },
+   {
+    "grid": "showdown_profit_hero",
+    "reader": "out",
+    "dest": "hero.won",
+    "box": [
+     258,
+     914,
+     382,
+     958
+    ],
+    "ms": 0.0,
+    "amount": null,
+    "text": null,
+    "conf": null,
+    "why": "out of scope (bonus / showdown label)"
+   }
+  ],
+  "register": {
+   "scale": 0.7958,
+   "dx": 383.1,
+   "dy": 262.4,
+   "iou": 0.8768
+  }
+ }
+]

@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf-8><title>live feed</title>
+<style>
+ body{background:#101418;color:#e6ebf1;font:14px/1.45 system-ui;margin:14px}
+ h1{font-size:16px;margin:0 0 4px} .bar{color:#8b9bb0;font-size:12px;margin-bottom:10px}
+ .row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+ figure{margin:0} figcaption{color:#8b9bb0;font-size:12px;margin-bottom:3px}
+ img{border:1px solid #2a3340;background:#000;display:block}
+ .full{max-height:560px} .tab{max-height:560px}
+ pre{background:#1b2029;border:1px solid #2a3340;border-radius:6px;padding:9px 11px;
+      white-space:pre-wrap;max-width:1180px}
+ table{border-collapse:collapse;font-size:13px;margin-top:8px}
+ th,td{padding:4px 10px;border-bottom:1px solid #232c37;text-align:left}
+ .ok{color:#7fd6a2} .ab{color:#d8a07c}
+</style>
+<h1>Live capture feed &mdash; 18:19:58</h1>
+<div class="bar">TABLE NOT FOUND: felt aspect mismatch sx=0.522 sy=0.382</div>
+<div class="row">
+ <figure><figcaption>capture surface (2560x1440) + detected table</figcaption>
+  <img class="full" src="feed_full.jpg?n=726"></figure>
+ <figure><figcaption>registered table (canonical canvas -)</figcaption>
+  <img class="tab" src="feed_raw.jpg?n=726"></figure>
+ <figure><figcaption>grids on that canvas (35 boxes)</figcaption>
+  <img class="tab" src="feed_grid.jpg?n=726"></figure>
+</div>
+<pre>last full read 0s ago</pre>
+<table><tr><th>grid</th><th>value</th><th>conf</th><th>cost</th></tr><tr><td>seat_tl_stack</td><td class=ab>abstain: no stack line in this grid (yellow ink 0 < 40)</td><td></td><td>0 ms</td></tr><tr><td>seat_tr_stack</td><td class=ab>abstain: no stack line in this grid (yellow ink 0 < 40)</td><td></td><td>0 ms</td></tr><tr><td>seat_ml_stack</td><td class=ab>abstain: no stack line in this grid (yellow ink 0 < 40)</td><td></td><td>0 ms</td></tr><tr><td>seat_mr_stack</td><td class=ab>abstain: no stack line in this grid (yellow ink 36 < 40)</td><td></td><td>0 ms</td></tr><tr><td>hero_stack</td><td class=ab>abstain: ocr found nothing</td><td></td><td>3160 ms</td></tr><tr><td>pot</td><td class=ab>abstain: no white text band in the pot region</td><td></td><td>2 ms</td></tr><tr><td>seat_tl_bet</td><td class=ab>abstain: no chip ink in the bet grid</td><td></td><td>0 ms</td></tr><tr><td>seat_tr_bet</td><td class=ab>abstain: no chip ink in the bet grid</td><td></td><td>0 ms</td></tr><tr><td>seat_ml_bet</td><td class=ab>abstain: no chip ink in the bet grid</td><td></td><td>0 ms</td></tr><tr><td>seat_mr_bet</td><td class=ab>abstain: no chip ink in the bet grid</td><td></td><td>0 ms</td></tr><tr><td>hero_bet</td><td class=ok>0</td><td>0.995</td><td>495 ms</td></tr></table><pre>stage timings {"register_ms": 295.5, "normalise_ms": 2.2, "total_ms": 297.7, "read_ms": 3657.7}</pre>
+<script>setTimeout(()=>location.reload(), 1500);</script>
