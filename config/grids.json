@@ -106,15 +106,16 @@
   "_measured": "p2_preflop.jpg: chip + '110K' at x=440-538, y=772-822"
  },
  "pot": {
-  "x0": 340,
-  "y0": 350,
-  "x1": 455,
-  "y1": 382,
+  "x0": 323,
+  "y0": 384,
+  "x1": 563,
+  "y1": 416,
   "_measured": "p2_preflop.jpg: the centre pot line reads 'Pot: 270K' at x=345-450, y=352-378. The old box (288,394,392,424) sat low and left of it. Note this is the street-total pot line; the same text appears at y=393-408 in dataset/raw/vid_t03601.jpg, i.e. the line moves with the amount of text above it, so the reader must search a band, not one fixed row.",
   "_band_y": [
-   345,
-   415
-  ]
+   374,
+   430
+  ],
+  "_remeasured": "2026-12-10 tools/pot_white_fit.py: the pot line is WHITE text on felt; bet-chip values are yellow. Bands filtered to 10-26 rows so the board cards (120+ rows) are excluded - an earlier version matched a card face. The old box (340,350,455,382) sat on a seat's bet chip, so the reader transcribed the chip ('.000', '1176K')."
  },
  "blinds": {
   "x0": 230,
